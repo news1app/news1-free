@@ -2,30 +2,29 @@
   "schemaVersion": 3,
   "freeMode": true,
   "demo": false,
-  "generatedAtWib": "24 Dec 2026 04:21 WIB",
-  "generatedAtIso": "2026-12-24T04:21:16.028604+07:00",
+  "generatedAtWib": "24 Dec 2026 08:57 WIB",
+  "generatedAtIso": "2026-12-24T08:57:55.262869+07:00",
   "coverageWindow": "24 jam berita • 7 hari kalender",
   "warnings": [
     "Mode gratis: analisis berita bersifat rule-based dari headline/metadata; isi paywall tidak direkonstruksi.",
     "Trading Economics diprioritaskan sebagai sumber berita/referensi publik. API resmi Trading Economics tidak dipakai karena memerlukan API key.",
     "Jika feed publik gagal, data ditandai cached/tidak tersedia dan tidak diisi dengan angka rekaan.",
     "XAUUSD: harga live gagal; memakai cache terakhir.",
-    "Kalender Forex Factory tidak tersedia pada run ini (ff_calendar_nextweek.json).",
-    "Headline Yahoo Finance-7 gagal diindeks pada run ini."
+    "Kalender Forex Factory tidak tersedia pada run ini (ff_calendar_nextweek.json)."
   ],
   "summary": {
     "xauusd": "NETRAL",
-    "dxy": "BULLISH",
+    "dxy": "NETRAL",
     "yield": "NETRAL",
     "oil": "BEARISH",
     "dominantAsset": "WTI",
     "nextCatalyst": "24 Dec 2026 08:05 WIB • BOJ Gov Ueda Speaks",
     "bullScenario": "XAU menguat bila DXY dan US10Y melemah bersama, terutama setelah data AS lebih lunak. Oil menguat bila supply risk/geopolitik meningkat dan Brent-WTI mengonfirmasi.",
     "bearScenario": "XAU melemah bila DXY dan US10Y menguat bersama, terutama setelah data AS panas/kuat. Oil melemah bila supply normal dan Brent-WTI turun bersama.",
-    "confidencePct": 80,
+    "confidencePct": 76,
     "confidenceLabel": "RULE-BASED",
-    "analysisCount": 12,
-    "conflictCount": 6
+    "analysisCount": 4,
+    "conflictCount": 2
   },
   "marketSnapshot": [
     {
@@ -37,7 +36,7 @@
       "lastNumeric": 4429.8,
       "changePct": 0.517,
       "change": "+0.52%",
-      "source": "Yahoo Finance • futures proxy • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached",
+      "source": "Yahoo Finance • futures proxy • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached",
       "sourceUrl": "https://finance.yahoo.com/quote/GC%3DF",
       "referenceSource": "Trading Economics",
       "referenceUrl": "https://tradingeconomics.com/commodity/gold",
@@ -49,9 +48,9 @@
       "labelId": "Perak",
       "category": "Logam Mulia",
       "symbol": "SI=F",
-      "last": "42.20",
-      "lastNumeric": 42.2,
-      "changePct": 1.345,
+      "last": "42.23",
+      "lastNumeric": 42.23,
+      "changePct": 1.344,
       "change": "+1.34%",
       "source": "Yahoo Finance • futures",
       "priceType": "FUTURES",
@@ -66,10 +65,10 @@
       "labelId": "Tembaga",
       "category": "Logam Industri",
       "symbol": "HG=F",
-      "last": "5.4940",
-      "lastNumeric": 5.494,
-      "changePct": 0.255,
-      "change": "+0.26%",
+      "last": "5.4945",
+      "lastNumeric": 5.4945,
+      "changePct": 0.201,
+      "change": "+0.20%",
       "source": "Yahoo Finance • futures",
       "priceType": "FUTURES",
       "comment": "Naik dalam ±24 jam",
@@ -83,13 +82,13 @@
       "labelId": "Indeks dolar AS",
       "category": "Dollar",
       "symbol": "DX-Y.NYB",
-      "last": "106.335",
-      "lastNumeric": 106.335,
-      "changePct": 0.189,
-      "change": "+0.19%",
+      "last": "106.264",
+      "lastNumeric": 106.264,
+      "changePct": 0.089,
+      "change": "+0.09%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
-      "comment": "Naik dalam ±24 jam",
+      "comment": "Relatif datar / tertahan",
       "sourceUrl": "https://finance.yahoo.com/quote/DX-Y.NYB",
       "referenceSource": "Trading Economics",
       "referenceUrl": "https://tradingeconomics.com/united-states/currency",
@@ -117,10 +116,10 @@
       "labelId": "Dolar AS / Yen",
       "category": "FX",
       "symbol": "JPY=X",
-      "last": "161.810",
-      "lastNumeric": 161.81,
-      "changePct": 0.087,
-      "change": "+0.09%",
+      "last": "161.743",
+      "lastNumeric": 161.743,
+      "changePct": 0.044,
+      "change": "+0.04%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
       "comment": "Relatif datar / tertahan",
@@ -134,13 +133,13 @@
       "labelId": "Euro / Dolar AS",
       "category": "FX",
       "symbol": "EURUSD=X",
-      "last": "1.06790",
-      "lastNumeric": 1.0679,
-      "changePct": -0.226,
-      "change": "-0.23%",
+      "last": "1.06910",
+      "lastNumeric": 1.0691,
+      "changePct": -0.071,
+      "change": "-0.07%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
-      "comment": "Turun dalam ±24 jam",
+      "comment": "Relatif datar / tertahan",
       "sourceUrl": "https://finance.yahoo.com/quote/EURUSD%3DX",
       "referenceSource": "Trading Economics",
       "referenceUrl": "https://tradingeconomics.com/euro-area/currency",
@@ -151,10 +150,10 @@
       "labelId": "Pound / Dolar AS",
       "category": "FX",
       "symbol": "GBPUSD=X",
-      "last": "1.27510",
-      "lastNumeric": 1.2751,
-      "changePct": -0.339,
-      "change": "-0.34%",
+      "last": "1.27710",
+      "lastNumeric": 1.2771,
+      "changePct": -0.128,
+      "change": "-0.13%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
       "comment": "Turun dalam ±24 jam",
@@ -170,8 +169,8 @@
       "symbol": "BZ=F",
       "last": "88.39",
       "lastNumeric": 88.39,
-      "changePct": -3.325,
-      "change": "-3.32%",
+      "changePct": -2.857,
+      "change": "-2.86%",
       "source": "Yahoo Finance • futures",
       "priceType": "FUTURES",
       "comment": "Turun dalam ±24 jam",
@@ -185,10 +184,10 @@
       "labelId": "Minyak WTI",
       "category": "Energi",
       "symbol": "CL=F",
-      "last": "81.28",
-      "lastNumeric": 81.28,
-      "changePct": -3.833,
-      "change": "-3.83%",
+      "last": "81.30",
+      "lastNumeric": 81.3,
+      "changePct": -3.444,
+      "change": "-3.44%",
       "source": "Yahoo Finance • futures",
       "priceType": "FUTURES",
       "comment": "Turun dalam ±24 jam",
@@ -253,10 +252,10 @@
       "labelId": "Bitcoin",
       "category": "Crypto",
       "symbol": "BTC-USD",
-      "last": "46,912.54",
-      "lastNumeric": 46912.54,
-      "changePct": -1.731,
-      "change": "-1.73%",
+      "last": "47,076.00",
+      "lastNumeric": 47076.0,
+      "changePct": -0.186,
+      "change": "-0.19%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
       "comment": "Turun dalam ±24 jam",
@@ -267,6 +266,202 @@
     }
   ],
   "news": [
+    {
+      "publishedAtWib": "24 Dec 2026 07:39 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "U.S. Stock Futures Rise Ahead of Christmas Eve",
+      "titleId": "U.S. Stock Futures naik menjelang Christmas Eve",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lMzNOLVY2OWR3eHhoNVFwMF8zbUlvTmxpWTAzQ3lSNktlbDBjY1AyWG13a1RqbDlweWFQSlRuZWJYN1ZPaHRET0V5WnZPSXNTb3pPN1hYaWwzUlltOV9EZmJWb01YV3VJY1VFWWF6Nld6aWpsOUE?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 07:16 WIB",
+      "source": "Trading Economics",
+      "category": "Komoditas",
+      "title": "Silver Hits 4-week Low",
+      "titleId": "Perak Hits 4-week Low",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFNEpfNklmZV83OGJXRmJjVmRRMEd2VDNZaTFHN0poWUo4OEcxU09VWk9VVlJLenBBSTdad3dlUkFtX203b0hrZlFGZUF5R0hpYkRwS21kbVFmYzFjUktXUlNhb3VCTUxt?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 08:42 WIB",
+      "source": "Bloomberg",
+      "category": "Umum Trading",
+      "title": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape - Bloomberg.com",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFV6MVZzYXRtY0hjSmlKMkRxQXVmbnoxTmRNSnF6MjlEeEFESTM3ZXpmNHd6YmpkdWQzdEktMGlwWDVpSmhubGs5cDlyRkhCN3NnU0VLSmhScUEtUUNMRjBOWk1pcXUxYnpQeW4zbU5oSURfc3lnc2VOZldTWU01QkUwdHZRaXJpQzMxcDVJTGlxdW1fSFB0U2xjSmdvdzk3T2VORmN5YnlNTEZnQkRubmlMOTZWWTNpeFJJ?oc=5",
+      "publisherUrl": "https://www.bloomberg.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 06:58 WIB",
+      "source": "Trading Economics",
+      "category": "Makro & Data",
+      "title": "Japan Services Producer Inflation Eases to 3-Month Low",
+      "titleId": "Japan Services Producer inflasi mereda to 3-Month Low",
+      "impact": "HIGH",
+      "analysis": "Inflasi yang lebih dingin biasanya menekan yield dan USD sehingga mendukung emas, perak, FX non-USD dan aset berisiko.",
+      "assetImpacts": [
+        {
+          "asset": "XAUUSD",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Silver",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "DXY",
+          "direction": "↓",
+          "response": "TERTAHAN"
+        },
+        {
+          "asset": "US Treasury yields",
+          "direction": "↓",
+          "response": "MELAWAN"
+        },
+        {
+          "asset": "USDJPY",
+          "direction": "↓",
+          "response": "TERTAHAN"
+        },
+        {
+          "asset": "EURUSD",
+          "direction": "↑",
+          "response": "TERTAHAN"
+        },
+        {
+          "asset": "GBPUSD",
+          "direction": "↑",
+          "response": "MELAWAN"
+        },
+        {
+          "asset": "US equities",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Bitcoin",
+          "direction": "↑",
+          "response": "MELAWAN"
+        }
+      ],
+      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • DXY TERTAHAN",
+      "contradictions": "US Treasury yields melawan tekanan fundamental rule-based; GBPUSD melawan tekanan fundamental rule-based; Bitcoin melawan tekanan fundamental rule-based",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcUlQd3QwXzJPWXk0M2JoSi14ZEd6Rk9VN0sxU0lIMzltX215QWQxUjVGY1RGeVU0dXJzRXk0UU5vc1FJbDJCY1V4UE5mZnVlcVJmWkExVnRhXzVPdGJ5N29icTJZZG9vUldXTW5TQlYzeUw4dkZmYURDVGdxRExsWjA5Wng5elU?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 06:21 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "US and China Extend Trade Truce by 6 Months",
+      "titleId": "US and China Extend perdagangan Truce by 6 Months",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xeFZmaWxtNkdndjNadV9WeFBRZGIxQlpTY1Y1U3UxWkdUN002Q3gyeFVncHFpLUcxZzEzR252QmVoVTFHQWpMYnRra3pZRTZvQVRhVFNmQnN2YnNhblVCRExWMXdCVUo3NTZn?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 08:12 WIB",
+      "source": "Reuters",
+      "category": "Umum Trading",
+      "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
+      "publisherUrl": "https://www.reuters.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 05:57 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "NZX 50 Extends Record Run for Fifth Straight Session",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14X1JUdHJrb2lfWkRjQkdLU1ZYcTF1QUNBY2xyVnJpRHdiZ0lRSm9Cbkk3dVZvQkt1WXpnblRJRHR2VWEtRl9CcTdCQTV4X29nSGszT3Z6Q1prMzVkVDBZeGVIdzdfa2dycGxyQU1tQnc5alE?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 04:39 WIB",
+      "source": "Trading Economics",
+      "category": "Komoditas",
+      "title": "Commodity Crude Oil News",
+      "titleId": "Commodity Minyak Mentah News",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iUWw0a0cxSDNjcEFJbURSY1RwUkRtY0hWeWJCTWpEZFFBSUFiS2RXVHdUbFNWUXQ2dVJETGo2UFRxc1BrRGFQd2NXZXFGSThielZPaGVFQ3BNVHhtekY0X0l6RQ?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 08:10 WIB",
+      "source": "Bloomberg",
+      "category": "Umum Trading",
+      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg.com",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhNX1JNMk1XZkVHdDNCd0tGZ0lBRk9objc5eWVhTXp5a0UtWktrelJpZEV5NWpyaVFtQk84TTU5Zmt1a2w5MnZUenhHQlJYTUxnTkNBb1BvVVUtenRFOElKMFpORnY0c0ZVWnp0aDNNNkhUR0pmdkUyeTZEQ1A3dFZOel9PLUpubnp5a2NvSXJqMkd2RS1zcXdJUzUyQ0t5c2k2cHpJVGE1dWY0Rm1CLVQyUzV1ZmJFRDBvN3pNRllaX0NZ?oc=5",
+      "publisherUrl": "https://www.bloomberg.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 03:19 WIB",
+      "source": "Trading Economics",
+      "category": "Komoditas",
+      "title": "Gold Rebounds to $3,600",
+      "titleId": "Emas Rebounds to $3,600",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNUUFnY01TbDZObTBuU19UeWxhTU9OZDdSYklNXzQwX3Z5UVQtRFRMYmEtWFRkcV96MjVyQldIVUVvWjhFT2VBNTRSQWd3REQ5Ulc4dlpTbW9GaVBQQ0NyNHFrdzNOQQ?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
     {
       "publishedAtWib": "24 Dec 2026 02:51 WIB",
       "source": "Trading Economics",
@@ -283,117 +478,11 @@
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "24 Dec 2026 02:29 WIB",
-      "source": "Trading Economics",
-      "category": "Makro & Data",
-      "title": "Paraguay PPI Rises in November",
-      "titleId": "Paraguay PPI naik in November",
-      "impact": "HIGH",
-      "analysis": "Inflasi yang lebih panas biasanya mengangkat yield/USD dan menekan emas serta aset berisiko.",
-      "assetImpacts": [
-        {
-          "asset": "XAUUSD",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Silver",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "DXY",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "US Treasury yields",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "USDJPY",
-          "direction": "↑",
-          "response": "TERTAHAN"
-        },
-        {
-          "asset": "EURUSD",
-          "direction": "↓",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "GBPUSD",
-          "direction": "↓",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "US equities",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Bitcoin",
-          "direction": "↓",
-          "response": "MENGIKUTI"
-        }
-      ],
-      "priceResponse": "XAUUSD MELAWAN • Silver MELAWAN • DXY MENGIKUTI",
-      "contradictions": "XAUUSD melawan tekanan fundamental rule-based; Silver melawan tekanan fundamental rule-based; US equities melawan tekanan fundamental rule-based",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uNW16RC1mcG5xNDNTVms1cmpoNHVqNzNDWWhuVkJubmJ0eEJnVnFidTllRjFVR0lQcXpLcm10X1FRcE44MGdwaHZqMUppQUphQXlualdsR3g5eUtEakhabmVHUTJpbUo5OXpYM0FQbXdSWkJaOG9VNzlZU3Y?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "24 Dec 2026 04:12 WIB",
-      "source": "Bloomberg",
-      "category": "Umum Trading",
-      "title": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape - Bloomberg.com",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFV6MVZzYXRtY0hjSmlKMkRxQXVmbnoxTmRNSnF6MjlEeEFESTM3ZXpmNHd6YmpkdWQzdEktMGlwWDVpSmhubGs5cDlyRkhCN3NnU0VLSmhScUEtUUNMRjBOWk1pcXUxYnpQeW4zbU5oSURfc3lnc2VOZldTWU01QkUwdHZRaXJpQzMxcDVJTGlxdW1fSFB0U2xjSmdvdzk3T2VORmN5YnlNTEZnQkRubmlMOTZWWTNpeFJJ?oc=5",
-      "publisherUrl": "https://www.bloomberg.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "24 Dec 2026 01:32 WIB",
-      "source": "Trading Economics",
-      "category": "Komoditas",
-      "title": "Commodity Gold News",
-      "titleId": "Commodity Emas News",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XeVFxRWlVanhqdTZQaUZRXzdUYTZmWXR1S2xibnhyMkxRZFhjQ05nMFREaVA2ZWRESE1xUE5WNjdNcEJCU25IeFllUW1kOHhMcGMtRmZhWVM5ZU9L?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "24 Dec 2026 01:24 WIB",
-      "source": "Trading Economics",
-      "category": "Saham",
-      "title": "US Stocks Gain Momentum",
-      "titleId": "US saham Gain Momentum",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IZmFzNjNfbjJIR012M2YyeTU0VFIxaUFlYmw0bDdHM0RqclZBMDU3NWtuWjFoc3c4T3JwVktSSm1sb3ZxTFJTbGRzZ09iWnJjXzI4YnpsM1kwMDJHN2NfLTFzVDBFVlAyU3VwNm96SG5yM0ROcHc?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "24 Dec 2026 04:02 WIB",
-      "source": "Reuters",
+      "publishedAtWib": "24 Dec 2026 08:07 WIB",
+      "source": "Forex Factory",
       "category": "Geopolitik",
-      "title": "Warnings of cyber disruptions spur demand for small bills at Canadian ATMs",
-      "titleId": "",
+      "title": "Axios: Trump asked Russia not to attack Ukraine, urged Russians not to escalate before Christmas",
+      "titleId": "Axios: Trump asked Russia not to serangan Ukraine, urged Russians not to escalate before Christmas",
       "impact": "HIGH",
       "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
       "assetImpacts": [
@@ -430,8 +519,53 @@
       ],
       "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MELAWAN",
       "contradictions": "Brent melawan tekanan fundamental rule-based; WTI melawan tekanan fundamental rule-based; US equities melawan tekanan fundamental rule-based",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3hvZ2xNeG5CRlloUzcyY1k4WC1RVV93NHdHYVUtMENTYkFwLTQwYU1mbkJCZDh0bVJuTVFZVzBIZkhWdndlczYtdWNGWDRLQjB5MG5RUlVOR0JZV1FOZHdUM3dOLWJuZEFGMU1ubk94czF3QnluenVrWGx6TUZOam1kTlFtNm9jdFVUNjBVRy1KVnRpRTBuZ1JocDEyVFZRaUhPUW1xUDVIMlhpX05EemFzSDI1cXNtSjgtaXlKS2RVVzFGdmRaak0yWHY?oc=5",
-      "publisherUrl": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbF9EYzVSSXBSQTVzS1J5bi1NeDV6eWY1WmU4SDNIUlJuc2ZiUjFweXpnMjJKbFVmcEZCR2pILUpoanhua0IwM2h5N2lvSHdFRWo1NmZwWXFfMFlsd1otaDdFcUJjNVRrX2ZQS2ZOZ0t2Z3M0TFZBRzlQMDRoYnhROHV6LWJ3aTA5SVUyTWpPdURnUdIBlwFBVV95cUxQMFdFZEpNNUZsWElhRXdEbG0tUUx2NmlfT3hKNHNGTTB0aV9iR0JYMGg4NEFZSFdxdVdkYkFUaURTYWowMDhLOHhiaFd6RGlrcDJ3Q3NzdkpTZlYwZnc2YU9hQVFWdW1WMjBYRkY3dFZSRE9BSEVzQzFKU1RTdFZOcFN4UmkzdFg2TnpDRGpVTXpLeWQtYXdj?oc=5",
+      "publisherUrl": "https://www.forexfactory.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 01:32 WIB",
+      "source": "Trading Economics",
+      "category": "Komoditas",
+      "title": "Commodity Gold News",
+      "titleId": "Commodity Emas News",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XeVFxRWlVanhqdTZQaUZRXzdUYTZmWXR1S2xibnhyMkxRZFhjQ05nMFREaVA2ZWRESE1xUE5WNjdNcEJCU25IeFllUW1kOHhMcGMtRmZhWVM5ZU9L?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 01:28 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Faroe Islands Imports of footwear, gaiters and the like, from Colombia",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQak9hZlBXSVFKTUdDM19WYXpjX1FzX2tVR1pLNHo2Q1FicmdUZGJWUktxR1NxUEFwMFN3T1V5ZFRLWHpDLVRmSjJxRnFNeS14MkRoenZncC15eUFvdVlDY2ctMkdUeXFGdWx5RUpldXE0QmhTVTZHWGN1UkhUWXVkYWptR2xIVXJP?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 08:05 WIB",
+      "source": "Forex Factory",
+      "category": "Umum Trading",
+      "title": "China commerce ministry releases 2026 report on US compliance with WTO obligations",
+      "titleId": "China commerce ministry releases 2026 report setelah US compliance with WTO obligations",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVy1wZUpyNXBlNE9nSmlPbERUUVZXODRwLWtVa1dHTDFVM2hNZ005UURTdFF3OG1xWV9faXJ4RkI4R2FSa3N6SmFLWnlsc1p2M01SamNkZFZQd1FtdWtlSWtKUlRNc21lZWdub0tiRXE3NEUzSXRnSHJNUVFEQTJselVkQWVRSElGYUdtY3BEUnN5SkVqaEZv0gGcAUFVX3lxTE1fVXJmOGNjQnNwQjBYTnI1UTFVU084QWRvSkdGMlBlQzFnYmEzMlNXTDhmUzlXWm1LbGJ0dnl1LXN5eE9GTlp6b2g3TElkNUVKb1FER2pvTFdSZ2oxXzliVUNJZkttcnlvZVpPYUJwNWwwNXBCS2todFgwVXgzT1NSYm8wbzk4TGU1OExjV2JtbV9KVmNoeVJ3Yzc5Uw?oc=5",
+      "publisherUrl": "https://www.forexfactory.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
@@ -465,64 +599,18 @@
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "24 Dec 2026 04:02 WIB",
-      "source": "Reuters",
-      "category": "Makro & Data",
-      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-      "titleId": "Wall St ends lebih tinggi setelah Nvidia but perdagangan choppy saat inflasi data spurs caution",
-      "impact": "HIGH",
-      "analysis": "Inflasi yang lebih panas biasanya mengangkat yield/USD dan menekan emas serta aset berisiko.",
-      "assetImpacts": [
-        {
-          "asset": "XAUUSD",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Silver",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "DXY",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "US Treasury yields",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "USDJPY",
-          "direction": "↑",
-          "response": "TERTAHAN"
-        },
-        {
-          "asset": "EURUSD",
-          "direction": "↓",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "GBPUSD",
-          "direction": "↓",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "US equities",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Bitcoin",
-          "direction": "↓",
-          "response": "MENGIKUTI"
-        }
-      ],
-      "priceResponse": "XAUUSD MELAWAN • Silver MELAWAN • DXY MENGIKUTI",
-      "contradictions": "XAUUSD melawan tekanan fundamental rule-based; Silver melawan tekanan fundamental rule-based; US equities melawan tekanan fundamental rule-based",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-      "publisherUrl": "https://www.reuters.com",
+      "publishedAtWib": "24 Dec 2026 07:46 WIB",
+      "source": "Bloomberg",
+      "category": "Saham",
+      "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap - Bloomberg.com",
+      "titleId": "Asian saham to naik setelah perdagangan Truce, Tech Rebound: Markets Wrap - Bloomberg.com",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
+      "publisherUrl": "https://www.bloomberg.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
@@ -544,36 +632,6 @@
       "publishedAtWib": "24 Dec 2026 01:03 WIB",
       "source": "Trading Economics",
       "category": "Umum Trading",
-      "title": "Paraguay Economic Growth Accelerates in Q3",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ta1QtNjZucVBVVXdWZ1FiT3EwRDFEZ1NmekF4WUdvdkY2c1pGME9nQTVVS291SnVuQTZpQUs5Z3J3c2duVEpuNjRCaWRQWG9VLXJnTWsxQmdwQUlES3hEZ0RPd2QwZEphSjE4MFpsaG5tLUVQaWc?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "24 Dec 2026 03:42 WIB",
-      "source": "Bloomberg",
-      "category": "Makro & Data",
-      "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data - Bloomberg.com",
-      "titleId": "Treasuries Steady saat Traders Await Release of PCE inflasi Data - Bloomberg.com",
-      "impact": "HIGH",
-      "analysis": "Data inflasi adalah katalis tinggi. Arah baru valid setelah membandingkan actual vs forecast dan melihat reaksi DXY/yield.",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5",
-      "publisherUrl": "https://www.bloomberg.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "24 Dec 2026 01:03 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
       "title": "Ibovespa Erases Losses",
       "titleId": "",
       "impact": "LOW",
@@ -582,6 +640,36 @@
       "priceResponse": "",
       "contradictions": "",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hTVZRVWtXTVdJbldha3hsM201N2FTOTlKUzNJSVRRNkFGdHNxR0MtVERoMnhVT2NIbkFfdk9KSEFwVGxNMW10RTVMeGJXOEM2SkhGZzJKdEd2OE9vMjZPbWpxLW9ZM2pnYjdNcg?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 07:19 WIB",
+      "source": "Yahoo Finance",
+      "category": "Yield & Obligasi",
+      "title": "US Treasury Clarifies State Pathway for Stablecoin Issuers Under GENIUS Act",
+      "titleId": "",
+      "impact": "MEDIUM",
+      "analysis": "Yield Treasury adalah driver penting untuk DXY, XAUUSD dan saham. Arah harga perlu dibaca bersama sebab pergerakan yield.",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcTFGY1NKTkxING42YXNiU3pYaWJSWXAtclRWVnlRMjA2QXlIOTItb19tLUpQZWFwUlFDc0pyd3FiWl93dld0ekl6ZUtRNnZTdGRJaDk5MG11QlE1WTFCZUc3ckRTeXR0REhyLTJPMERJN3dXbzU5eVBMRnFGZUFhMm9HUTZnY2N3Ukl4UzVHeUtwMThGLXByaDA5ZzN0M0FGd1E?oc=5",
+      "publisherUrl": "https://finance.yahoo.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 01:03 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Paraguay Economic Growth Accelerates in Q3",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ta1QtNjZucVBVVXdWZ1FiT3EwRDFEZ1NmekF4WUdvdkY2c1pGME9nQTVVS291SnVuQTZpQUs5Z3J3c2duVEpuNjRCaWRQWG9VLXJnTWsxQmdwQUlES3hEZ0RPd2QwZEphSjE4MFpsaG5tLUVQaWc?oc=5",
       "publisherUrl": "https://tradingeconomics.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
@@ -601,33 +689,18 @@
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "24 Dec 2026 03:40 WIB",
-      "source": "Bloomberg",
+      "publishedAtWib": "24 Dec 2026 07:17 WIB",
+      "source": "Reuters",
       "category": "Umum Trading",
-      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg.com",
-      "titleId": "",
+      "title": "US, China to extend trade truce for six months despite chip tensions",
+      "titleId": "US, China to extend perdagangan truce for six months despite chip tensions",
       "impact": "LOW",
       "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhNX1JNMk1XZkVHdDNCd0tGZ0lBRk9objc5eWVhTXp5a0UtWktrelJpZEV5NWpyaVFtQk84TTU5Zmt1a2w5MnZUenhHQlJYTUxnTkNBb1BvVVUtenRFOElKMFpORnY0c0ZVWnp0aDNNNkhUR0pmdkUyeTZEQ1A3dFZOel9PLUpubnp5a2NvSXJqMkd2RS1zcXdJUzUyQ0t5c2k2cHpJVGE1dWY0Rm1CLVQyUzV1ZmJFRDBvN3pNRllaX0NZ?oc=5",
-      "publisherUrl": "https://www.bloomberg.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "24 Dec 2026 00:22 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "US Natural Gas Storage Drops as Expected",
-      "titleId": "US Natural Gas Storage turun saat Expected",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTdiQWl4SGhhUjZXa2M2T1V5Umt6LWhmUy1GQW4zZ2U4OWlETGhzSEpxUGFYOWpMQmM3SlYydEhaS2twbHZlUnJDS3ZONzZCYmFJcDNWMmIxYzZJT2lENmpCcGExLWZnRDNZYjVZN3ltNmRiUEs2dVJjVW0xT3ZnRkFsSFFCZWc?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+      "publisherUrl": "https://www.reuters.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
@@ -646,49 +719,33 @@
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "24 Dec 2026 03:20 WIB",
-      "source": "Reuters",
-      "category": "Geopolitik",
-      "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
-      "titleId": "Minyak prices settle 3% lebih rendah setelah Trump rules out immediate military action against Iran",
-      "impact": "HIGH",
-      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
-      "assetImpacts": [
-        {
-          "asset": "XAUUSD",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "Silver",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "Brent",
-          "direction": "↑",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "WTI",
-          "direction": "↑",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "US equities",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Bitcoin",
-          "direction": "↓",
-          "response": "MENGIKUTI"
-        }
-      ],
-      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MELAWAN",
-      "contradictions": "Brent melawan tekanan fundamental rule-based; WTI melawan tekanan fundamental rule-based; US equities melawan tekanan fundamental rule-based",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-      "publisherUrl": "https://www.reuters.com",
+      "publishedAtWib": "24 Dec 2026 00:22 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "US Natural Gas Storage Drops as Expected",
+      "titleId": "US Natural Gas Storage turun saat Expected",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTdiQWl4SGhhUjZXa2M2T1V5Umt6LWhmUy1GQW4zZ2U4OWlETGhzSEpxUGFYOWpMQmM3SlYydEhaS2twbHZlUnJDS3ZONzZCYmFJcDNWMmIxYzZJT2lENmpCcGExLWZnRDNZYjVZN3ltNmRiUEs2dVJjVW0xT3ZnRkFsSFFCZWc?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 07:17 WIB",
+      "source": "Bloomberg",
+      "category": "Umum Trading",
+      "title": "Nissan Resumes Talks to Combine With Honda, Financial Times Says - Bloomberg.com",
+      "titleId": "Nissan Resumes perundingan to Combine With Honda, Financial Times Says - Bloomberg.com",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXNFQVBlLTg4dWNZbDJHaUVzak9Qd0lpc2Nja09ZN2ZuRnhvV0dDR29mZGo5d1NhVFlHMEwtd1ZDQzVuZ3J5S3pKOS1pdUlVbXE3LVZVQUZpZnB5MWN5NGtwR0xadXBPNzRua3pVUEgyQ2xOZU9QLW1xRWVSYnNwTlFBT0hSekZka0xIcjhaMjBGalFQTk9acEF6dGNwNG5xbG9iSmNNOVVidTRmRFdzdmo1WWE?oc=5",
+      "publisherUrl": "https://www.bloomberg.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
@@ -722,109 +779,18 @@
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "24 Dec 2026 03:20 WIB",
+      "publishedAtWib": "24 Dec 2026 07:06 WIB",
       "source": "Bloomberg",
-      "category": "Makro & Data",
-      "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
-      "titleId": "US Stock Futures Steady menjelang inflasi Report: Markets Wrap - Bloomberg.com",
+      "category": "Bank Sentral",
+      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
+      "titleId": "Emas Holds Gain saat inflasi Data Offers Clues to Fed Rate Path - Bloomberg.com",
       "impact": "HIGH",
       "analysis": "Data inflasi adalah katalis tinggi. Arah baru valid setelah membandingkan actual vs forecast dan melihat reaksi DXY/yield.",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
       "publisherUrl": "https://www.bloomberg.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "23 Dec 2026 23:40 WIB",
-      "source": "Trading Economics",
-      "category": "FX",
-      "title": "Sterling Heads for Worst Annual Performance Since 2022",
-      "titleId": "",
-      "impact": "MEDIUM",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WTElKZXBXUy1mb1JzREtVOFh6bUx4cDlZQTFyN3ZRZHNjb25GU2ZtZ2RYNnVwNzlWYnhLdUZONU8xSHdCRm81NjlsRHRDaEFsLWtuWkdMTUJFMURJQk93NHBITTQ3R3dFdnJFQmwzeGJFUQ?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "23 Dec 2026 23:40 WIB",
-      "source": "Trading Economics",
-      "category": "Saham",
-      "title": "Italian Stocks Extend Rally to 5-Week High",
-      "titleId": "Italian saham Extend Rally to 5-Week High",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xNEo3a0R1OG1SOWt2dzZuMlNpMjZJeDlIQzcxbEdXN2RFdXo5QVVvRTlfZ1ZPQThJODBldngtYjZIeEh2dGRkR3dXTDVhNzFuZVdnZ1YwNlU5MkV5RmRnQ2RBMldkTDRaMWJF?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "24 Dec 2026 03:05 WIB",
-      "source": "Reuters",
-      "category": "Makro & Data",
-      "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
-      "titleId": "Emas near one-month low saat US rate-hike bets persist despite soft inflasi data",
-      "impact": "HIGH",
-      "analysis": "Inflasi yang lebih panas biasanya mengangkat yield/USD dan menekan emas serta aset berisiko.",
-      "assetImpacts": [
-        {
-          "asset": "XAUUSD",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Silver",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "DXY",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "US Treasury yields",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "USDJPY",
-          "direction": "↑",
-          "response": "TERTAHAN"
-        },
-        {
-          "asset": "EURUSD",
-          "direction": "↓",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "GBPUSD",
-          "direction": "↓",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "US equities",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Bitcoin",
-          "direction": "↓",
-          "response": "MENGIKUTI"
-        }
-      ],
-      "priceResponse": "XAUUSD MELAWAN • Silver MELAWAN • DXY MENGIKUTI",
-      "contradictions": "XAUUSD melawan tekanan fundamental rule-based; Silver melawan tekanan fundamental rule-based; US equities melawan tekanan fundamental rule-based",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-      "publisherUrl": "https://www.reuters.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
@@ -845,6 +811,36 @@
     {
       "publishedAtWib": "23 Dec 2026 23:40 WIB",
       "source": "Trading Economics",
+      "category": "Saham",
+      "title": "Italian Stocks Extend Rally to 5-Week High",
+      "titleId": "Italian saham Extend Rally to 5-Week High",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xNEo3a0R1OG1SOWt2dzZuMlNpMjZJeDlIQzcxbEdXN2RFdXo5QVVvRTlfZ1ZPQThJODBldngtYjZIeEh2dGRkR3dXTDVhNzFuZVdnZ1YwNlU5MkV5RmRnQ2RBMldkTDRaMWJF?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 06:48 WIB",
+      "source": "Reuters",
+      "category": "Geopolitik",
+      "title": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM19oX1dmX09sMGFhQnczeEhsNHpIVFlQTUd4MWtLSzAwcjVwMDdjekh4NDg0Rk8yZExmQjhkcHZYcDFpOF9tNHJwOTFsNXJvUDlNRHhiNlNnMUVFRXRJNDJ6VzBaUFNqZGd1YVNDTklILW10Vy1zeUR4dzBrSldHSm8wcUxyVjlBcUltb0Y0cVA1Y0t5c04wT3FpMFhKTER5Yi1MVktaVjV4MVFvQXluLWJkZS1Odw?oc=5",
+      "publisherUrl": "https://www.reuters.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "23 Dec 2026 23:40 WIB",
+      "source": "Trading Economics",
       "category": "Umum Trading",
       "title": "Gasoline Recovers Some Ground",
       "titleId": "",
@@ -858,18 +854,33 @@
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "24 Dec 2026 02:52 WIB",
-      "source": "Forex Factory",
-      "category": "Komoditas",
-      "title": "Gold with No Drama | Page 5663",
-      "titleId": "Emas with No Drama | Page 5663",
+      "publishedAtWib": "23 Dec 2026 23:40 WIB",
+      "source": "Trading Economics",
+      "category": "FX",
+      "title": "Sterling Heads for Worst Annual Performance Since 2022",
+      "titleId": "",
+      "impact": "MEDIUM",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WTElKZXBXUy1mb1JzREtVOFh6bUx4cDlZQTFyN3ZRZHNjb25GU2ZtZ2RYNnVwNzlWYnhLdUZONU8xSHdCRm81NjlsRHRDaEFsLWtuWkdMTUJFMURJQk93NHBITTQ3R3dFdnJFQmwzeGJFUQ?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "24 Dec 2026 06:47 WIB",
+      "source": "Reuters",
+      "category": "Umum Trading",
+      "title": "South America battles deadly floods as El Niño threatens more heavy rain",
+      "titleId": "South America battles deadly floods saat El Niño threatens more heavy rain",
       "impact": "LOW",
       "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuVUUzZC1sbzZoZUZoalNtcXFvcC1vSVZ2N3ZURXprcVROaUVYbVB0VnhpUWJzc3dWY2hWbFQxMERtSVlOZXhJS094MFVqejlTSk5hc0tLX3YyNUN2aUNjUDZoOXJjbjJRTWJrY2RiZUplN3FIN2ItQ1FSVzE?oc=5",
-      "publisherUrl": "https://www.forexfactory.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdENIZ3pjdVBTMmM1N2J5VUdkcXNxZWxTYlFvX3VWV3JuX1FSbTd1TndtWFNGRFVXcHEyaXRLZlRfS3pOMTlDYllxWkpaRlhKbTZCeXNheXowa3ppT1E3UTduSTZaS01Vd2EyYnNaa2dtVjB1WS1SZEJIQko0RTlMNnowS21QTDRZS3FveEFsRnhPUnFPSDBlVjcwWnozNzEwTmZfdjFHTkNpWkFSbVFfajlUdkg3d3V2amppcjJ3U25EdDQ?oc=5",
+      "publisherUrl": "https://www.reuters.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
@@ -903,18 +914,18 @@
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "24 Dec 2026 02:44 WIB",
-      "source": "Bloomberg",
+      "publishedAtWib": "24 Dec 2026 06:45 WIB",
+      "source": "Forex Factory",
       "category": "Umum Trading",
-      "title": "Industrial Metals Fall as Risk Appetite Sags in Wider Markets - Bloomberg.com",
-      "titleId": "Industrial Metals turun saat Risk Appetite Sags in Wider Markets - Bloomberg.com",
-      "impact": "MEDIUM",
-      "analysis": "Tembaga sensitif terhadap ekspektasi pertumbuhan global dan permintaan China; konfirmasi dengan DXY dan risk sentiment.",
+      "title": "Are You Cut Out To Be A Trader?",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNm1CbTFEYzNzbElFdF80eEtZc2JxeW44MWNiTmNkc1V5VFRZUE9ZVWdQVmxMdXdDWENGaHdMLTNvaGtoeHVIYmZKMDlHQlhRTTYyVjdpVnAzUzJscm9ZMzZkNDlDSVJfVThHTzZXNTNjVTB6anF5N2F2SkpMbTJRSWh6SVVmYlVmRHBIdFF4XzVGcDdoWDdhbFg4WjBGUGdsbGlYUDQ1T0ZKTTBTS2w0WDBCMmNBUQ?oc=5",
-      "publisherUrl": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oLXdacHRtcGkxT3VadHNudW5WVnotMDhtNnVhSktCX2d0YkFyVjV6OW1VRWZTa1BJV2dwUjJhMUVEZ2g2Ql9nSExpV1pjdUc1VWVaLUxzSWtGREJTemdGSUpkSWQwSnJMT1ZOZUEtTWRJaHNqa2NDN0tJWEvSAYIBQVVfeXFMUEt0NVlvdUFBTXNFTjdUcjZ3dzVTenJnZG5rblpSVXY5YjhXemhjT3lmWVpMX1JVYlFpMU9QTnJTWEk2dktCb3F2SGdsVEhuSHhleTljbWJHWjBMOE1YZnlUSUlKV3Q5U1Z6WXFaeE5ydXBDTkt6bHNUZFFNNEFaMU5KZw?oc=5",
+      "publisherUrl": "https://www.forexfactory.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
@@ -948,63 +959,17 @@
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "24 Dec 2026 02:42 WIB",
+      "publishedAtWib": "24 Dec 2026 06:44 WIB",
       "source": "Bloomberg",
-      "category": "Makro & Data",
-      "title": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers - Bloomberg.com",
-      "titleId": "US saham naik saat Key inflasi Print Cools, Nvidia Recovers - Bloomberg.com",
-      "impact": "HIGH",
-      "analysis": "Inflasi yang lebih panas biasanya mengangkat yield/USD dan menekan emas serta aset berisiko.",
-      "assetImpacts": [
-        {
-          "asset": "XAUUSD",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Silver",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "DXY",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "US Treasury yields",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "USDJPY",
-          "direction": "↑",
-          "response": "TERTAHAN"
-        },
-        {
-          "asset": "EURUSD",
-          "direction": "↓",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "GBPUSD",
-          "direction": "↓",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "US equities",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Bitcoin",
-          "direction": "↓",
-          "response": "MENGIKUTI"
-        }
-      ],
-      "priceResponse": "XAUUSD MELAWAN • Silver MELAWAN • DXY MENGIKUTI",
-      "contradictions": "XAUUSD melawan tekanan fundamental rule-based; Silver melawan tekanan fundamental rule-based; US equities melawan tekanan fundamental rule-based",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
+      "category": "Umum Trading",
+      "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund - Bloomberg.com",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEwxR3p2MFdZeXhnamRwSWRnejBoRFo4a19VcnhCVDNnQzh4RERuVncxa2lrT1dKN1pQVnhhZlAxT2dhUncwY2VlVmZfdmNCbFozaDdyVzM4UmMtanJhUXhlM1JjdWNkRDh5aFdhRE5aelprSkxLR2JCUnFhU29xUFlPdXd4djljemRYTEpGSFpiMHp6S0hya29jaG1aSklLZXczcU5kZHo?oc=5",
       "publisherUrl": "https://www.bloomberg.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
@@ -1039,17 +1004,17 @@
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "24 Dec 2026 02:28 WIB",
+      "publishedAtWib": "24 Dec 2026 06:43 WIB",
       "source": "Reuters",
       "category": "Umum Trading",
-      "title": "US weekly jobless claims unchanged at historically low levels",
+      "title": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows",
       "titleId": "",
       "impact": "LOW",
       "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdWk2a3h6T2FfLUVOMlVrOGpqY0VRSWVQMkFINXBaZm54bFFmUzZsc0JtOVV0Qi1PNXBocVVxOERIVjVpang4NlNYRDhqMWhmdGh1N0IwWkl3eWlOdjl4Mm9mUDB4bkY1bXpKdlRLam9BVURtZHVEeWJIbGtwcHk3alQzd0dCR2d5X0NlSjR5dEFhSVRMUTUwNEhBOG9Md21YWV9MOC1R?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw?oc=5",
       "publisherUrl": "https://www.reuters.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
@@ -1084,173 +1049,22 @@
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "24 Dec 2026 02:28 WIB",
-      "source": "Reuters",
-      "category": "Umum Trading",
-      "title": "Trump to sign first farm bill since 2018, issue order on food stamps",
-      "titleId": "Trump to sign first farm bill since 2018, issue order setelah food stamps",
+      "publishedAtWib": "24 Dec 2026 06:41 WIB",
+      "source": "Yahoo Finance",
+      "category": "Komoditas",
+      "title": "Robert Kiyosaki Told CNN in February 2009 to Look at ‘Buying Gold if You Have a Lot of Money.’ $100,000 in Gold the Next Day Grew to About $370,600",
+      "titleId": "Robert Kiyosaki Told CNN in February 2009 to Look at ‘Buying Emas if You Have a Lot of Money.’ $100,000 in Emas the Next Day Grew to About $370,600",
       "impact": "LOW",
       "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-      "publisherUrl": "https://www.reuters.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "23 Dec 2026 21:07 WIB",
-      "source": "Trading Economics",
-      "category": "Makro & Data",
-      "title": "Dollar Appreciates After PCE",
-      "titleId": "Dolar Appreciates setelah PCE",
-      "impact": "HIGH",
-      "analysis": "Data inflasi adalah katalis tinggi. Arah baru valid setelah membandingkan actual vs forecast dan melihat reaksi DXY/yield.",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HQXZmV0ZpcmlYMFdJdFROYVJSbWNpbGRmQXNISjFRYy03bmNPYkd2WV9Yalp5RXoxWUtqMkF4aDI0QnQtakNSSW5yVUV6Ql9KV1ZlS01ycU41ZGw0OEd2UDZldlpMVUVKWjNLdjMtbVE?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "23 Dec 2026 21:07 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "US Building Permits Fall Less than Expected",
-      "titleId": "US Building Permits turun Less than Expected",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0Q0FfYXVySVdrMEpTYmp0UjV6Sm1XM0lzTzc5M1NHeTZjalRJUDJGV1FFTDNSQlBfdjBXNjlFeHNQaWVkM3NUUnUtdUZtTHNWQWE4TjNZcVJWUzcycXlfWExiejdxSm14VHFFMlRrQnJ6TzNycWVKTWh4aw?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "24 Dec 2026 02:20 WIB",
-      "source": "Reuters",
-      "category": "Bank Sentral",
-      "title": "Serbia's parliament speaker gives ex-central bank chief Soskic mandate to form government",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXBrcDJBSzhMd1pxSnd2RXItbTlERWNHcWVNTlltc0Z1SU92QllkbGJwTGpta3BOTnoxWmcxNWw2SUVRRnZ4SzFJcVl0d1Z1NGxuc1pWUTQyYm9Nc014Ui1DNTRyS181VWtvWE54RmpNMVNpU0p5S1g1NWV0aDBVSEJsQ2NhaEZZUWRhaUpjODVjbHJIaTR1dEZlRDRSY2hhYnNfakxxQk5ZTlpoOXBHS1FraDJFczA?oc=5",
-      "publisherUrl": "https://www.reuters.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "23 Dec 2026 21:07 WIB",
-      "source": "Trading Economics",
-      "category": "Yield & Obligasi",
-      "title": "US 10-Year Treasury Yield Little Changed Above 5%",
-      "titleId": "US 10-Year Imbal hasil Treasury Little Changed Above 5%",
-      "impact": "MEDIUM",
-      "analysis": "Yield Treasury adalah driver penting untuk DXY, XAUUSD dan saham. Arah harga perlu dibaca bersama sebab pergerakan yield.",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1QyS0dPVVNrVElJMFliRTd3a0JGMEVha0FjZzRITm45d1JScHhEWkRJcWYydnRqenVUU2Q2RV9ZX3dVR2dyVHFWVHllTllkMG1zMmpqTHBhWk13MXJYV1BVSUJFamNKeE1HekotNHNYUHJ6WlhHYlBUOXFYMnJMTG9n?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "23 Dec 2026 20:53 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "US Real Personal Spending Rebounds in November",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMjdlM045c1dXN0JCcUx0cmJkSmZqU2x4TlZUSlNYanlCWW55RlB5bUpwZDlfWnBlRnBoNjVjVHJhVVFTaTBiU3dJZXZOWEJnYzNkMDdRZkpINWNHRzkwenlFZ0FPcnVpSUNRY3JHbkZFQWIxT1dJOUtPc2tMTi1vV2ZNXzUza0ky?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "24 Dec 2026 02:20 WIB",
-      "source": "Forex Factory",
-      "category": "Bank Sentral",
-      "title": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
-      "titleId": "Fed’s favored inflasi measure shows prices climbed 3.8% last month, above central bank’s target",
-      "impact": "HIGH",
-      "analysis": "Data inflasi adalah katalis tinggi. Arah baru valid setelah membandingkan actual vs forecast dan melihat reaksi DXY/yield.",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmQzQjliX1pBSWRuNU5LbkNlV0MtUmQySmVqdy12U3VHR1U0aHBaSG5wUFBFc3oxUXNEaTBuQXhYOG1MLXBCSmxIT0tSYllOVUZCei00MmFkZlB2d01TZTVoWmQ5LUF4TktJd0h4WTNTamRxZlBkMmxrV1puWTVkcnZibUVRTFh6ajRCblBSYUFPM2xITzd2dXR6QTjSAaIBQVVfeXFMUGw4YmRmMDZ2d0lLT0RILUM1OGRsdm5XX25vN2RNLXRKYUlkZm5ZMjdwd2RTT0Nzbk5ja1JxTVBsLTFIcktzQ0xtWW5TRXJvaFBzaGNuZE5rZHlJY2c4ZzFHTWM5bnZDTl94a0NTSUlaSmJyOHpiVEo2SlVkd05lTk5zdWFRaTRJd294dkttdUZ1djB1RTlURlo1WXQ2cTg0SUpn?oc=5",
-      "publisherUrl": "https://www.forexfactory.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "23 Dec 2026 20:53 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "US Corporate Profits Revised Lower in Q3",
-      "titleId": "US Corporate Profits Revised lebih rendah in Q3",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4LUZ0YkhEVXJOclZXOFhrYzJwQkRFX2Nrb0xIQW9PNGtWbmxvMDBPMlRuVG41RkpYWkZocC12akJ4RHk2WkxUdW4zeF93TjVsTHQ0YUdta1V5UFhuVU5ORG9ycjN2bU9seFZJLS1kRHRONzRDT2dsRUIybjE?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "23 Dec 2026 20:53 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "Canada Weekly Earnings Rise Most in Over 1 Year",
-      "titleId": "Canada Weekly Earnings naik Most in Over 1 Year",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95dklNck9rOGRHcm05UGpNUzlrWl9rNHVTeTFoX2h4SjRCTUJrU1FKYm1FNmhCd2tOQjdXUkpXSi1BMzNsTnhXMS1ReXVQaEg2MGFsVHM5SlZrOWtFR29FZ0hTWm9CZlRWOUNF?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "24 Dec 2026 02:15 WIB",
-      "source": "Reuters",
-      "category": "Geopolitik",
-      "title": "Russia strikes Kyiv offices of International Committee of the Red Cross, Ukrainian minister says",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdmpkNmVHUDV1Q0hwZVFaTGRBNXNsU3pFdXItWnNabld4a213UGhoN2twZGhtZEdGeFhieFJPVVpnd1p6ZzRJSVNUXzlSQ1h0SG42cWt5T3hDY2N0TFVjMHpGVmNmQkFDU2lER3VRRU1sOXcwd2JweFpLNzJQNGNHdzlOUkNVUks5QjB1WFM1WnhkWmREWmRiSk1wN2xYZmUzbVdUeG9sTHZEQjVvNDI2WXRtZHlYVmlWOGUwbnVmSQ?oc=5",
-      "publisherUrl": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ281OUMyVG0zTDJ4Um04Tk55UG1RdjZxb19HeWxsYVRBTktNb3padW1CSWZMU3E1aW1tUnBOaTdKOE1hUFBoY0RMcFZGU195cnd3enNnMFloRmRKUlFzTDVad293UkQwaDRLRk1raHF6NDhiX1hCNk9WWTVvVjRJcWJ4blZ3RnZ0MTZrR1d2NzB2YUV0OXdWSVZEbDdZc1FNMW8wRHd3?oc=5",
+      "publisherUrl": "https://finance.yahoo.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     }
   ],
   "calendar": [
-    {
-      "datetimeWib": "24 Dec 2026 06:50 WIB",
-      "timestamp": 1798069800,
-      "currency": "JPY",
-      "event": "SPPI y/y",
-      "eventId": "SPPI y/y",
-      "impact": "LOW",
-      "actual": "—",
-      "forecast": "4.0%",
-      "previous": "4.2%",
-      "revision": "—",
-      "source": "Forex Factory / FairEconomy",
-      "url": "https://www.forexfactory.com/calendar",
-      "referenceSource": "Trading Economics",
-      "referenceUrl": "https://tradingeconomics.com/calendar"
-    },
     {
       "datetimeWib": "24 Dec 2026 08:05 WIB",
       "timestamp": 1798074300,
@@ -1493,11 +1307,11 @@
     }
   ],
   "sourceStats": {
-    "Reuters": 8,
+    "Reuters": 5,
     "Bloomberg": 6,
-    "Yahoo Finance": 0,
+    "Yahoo Finance": 2,
     "Trading Economics": 32,
-    "Forex Factory": 2
+    "Forex Factory": 3
   },
   "sources": {
     "marketPrimary": "Yahoo Finance public chart endpoint",
