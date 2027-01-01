@@ -2,15 +2,16 @@
   "schemaVersion": 3,
   "freeMode": true,
   "demo": false,
-  "generatedAtWib": "02 Jan 2027 01:15 WIB",
-  "generatedAtIso": "2027-01-02T01:15:22.285255+07:00",
+  "generatedAtWib": "02 Jan 2027 06:50 WIB",
+  "generatedAtIso": "2027-01-02T06:50:59.596130+07:00",
   "coverageWindow": "24 jam berita • 7 hari kalender",
   "warnings": [
     "Mode gratis: analisis berita bersifat rule-based dari headline/metadata; isi paywall tidak direkonstruksi.",
     "Trading Economics diprioritaskan sebagai sumber berita/referensi publik. API resmi Trading Economics tidak dipakai karena memerlukan API key.",
     "Jika feed publik gagal, data ditandai cached/tidak tersedia dan tidak diisi dengan angka rekaan.",
     "XAUUSD: harga live gagal; memakai cache terakhir.",
-    "Kalender Forex Factory tidak tersedia pada run ini (ff_calendar_nextweek.json)."
+    "Kalender Forex Factory tidak tersedia pada run ini (ff_calendar_nextweek.json).",
+    "Headline Forex Factory-8 gagal diindeks pada run ini."
   ],
   "summary": {
     "xauusd": "NETRAL",
@@ -23,8 +24,8 @@
     "bearScenario": "XAU melemah bila DXY dan US10Y menguat bersama, terutama setelah data AS panas/kuat. Oil melemah bila supply normal dan Brent-WTI turun bersama.",
     "confidencePct": 74,
     "confidenceLabel": "RULE-BASED",
-    "analysisCount": 11,
-    "conflictCount": 5
+    "analysisCount": 13,
+    "conflictCount": 0
   },
   "marketSnapshot": [
     {
@@ -36,7 +37,7 @@
       "lastNumeric": 4429.8,
       "changePct": 0.517,
       "change": "+0.52%",
-      "source": "Yahoo Finance • futures proxy • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached",
+      "source": "Yahoo Finance • futures proxy • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached • cached",
       "sourceUrl": "https://finance.yahoo.com/quote/GC%3DF",
       "referenceSource": "Trading Economics",
       "referenceUrl": "https://tradingeconomics.com/commodity/gold",
@@ -84,8 +85,8 @@
       "symbol": "DX-Y.NYB",
       "last": "107.447",
       "lastNumeric": 107.447,
-      "changePct": -0.013,
-      "change": "-0.01%",
+      "changePct": 0.0,
+      "change": "+0.00%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
       "comment": "Relatif datar / tertahan",
@@ -101,8 +102,8 @@
       "symbol": "^TNX",
       "last": "5.200%",
       "lastNumeric": 5.2,
-      "changePct": -0.038,
-      "change": "-0.04%",
+      "changePct": 0.0,
+      "change": "+0.00%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
       "comment": "Relatif datar / tertahan",
@@ -118,8 +119,8 @@
       "symbol": "JPY=X",
       "last": "162.550",
       "lastNumeric": 162.55,
-      "changePct": -0.217,
-      "change": "-0.22%",
+      "changePct": -0.123,
+      "change": "-0.12%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
       "comment": "Turun dalam ±24 jam",
@@ -133,10 +134,10 @@
       "labelId": "Euro / Dolar AS",
       "category": "FX",
       "symbol": "EURUSD=X",
-      "last": "1.05520",
-      "lastNumeric": 1.0552,
-      "changePct": 0.075,
-      "change": "+0.08%",
+      "last": "1.05440",
+      "lastNumeric": 1.0544,
+      "changePct": 0.041,
+      "change": "+0.04%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
       "comment": "Relatif datar / tertahan",
@@ -150,10 +151,10 @@
       "labelId": "Pound / Dolar AS",
       "category": "FX",
       "symbol": "GBPUSD=X",
-      "last": "1.26670",
-      "lastNumeric": 1.2667,
-      "changePct": -0.018,
-      "change": "-0.02%",
+      "last": "1.26770",
+      "lastNumeric": 1.2677,
+      "changePct": -0.001,
+      "change": "-0.00%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
       "comment": "Relatif datar / tertahan",
@@ -203,11 +204,11 @@
       "symbol": "^GSPC",
       "last": "7,265.61",
       "lastNumeric": 7265.61,
-      "changePct": 0.489,
-      "change": "+0.49%",
+      "changePct": 0.0,
+      "change": "+0.00%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
-      "comment": "Naik dalam ±24 jam",
+      "comment": "Relatif datar / tertahan",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC",
       "referenceSource": "Trading Economics",
       "referenceUrl": "https://tradingeconomics.com/united-states/stock-market",
@@ -220,11 +221,11 @@
       "symbol": "^DJI",
       "last": "49,520.78",
       "lastNumeric": 49520.78,
-      "changePct": 0.429,
-      "change": "+0.43%",
+      "changePct": -0.0,
+      "change": "-0.00%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
-      "comment": "Naik dalam ±24 jam",
+      "comment": "Relatif datar / tertahan",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EDJI",
       "referenceSource": "Trading Economics",
       "referenceUrl": "https://tradingeconomics.com/united-states/stock-market",
@@ -237,11 +238,11 @@
       "symbol": "^IXIC",
       "last": "24,493.17",
       "lastNumeric": 24493.168,
-      "changePct": 0.642,
-      "change": "+0.64%",
+      "changePct": 0.0,
+      "change": "+0.00%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
-      "comment": "Naik dalam ±24 jam",
+      "comment": "Relatif datar / tertahan",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC",
       "referenceSource": "Trading Economics",
       "referenceUrl": "https://tradingeconomics.com/united-states/stock-market",
@@ -252,13 +253,13 @@
       "labelId": "Bitcoin",
       "category": "Crypto",
       "symbol": "BTC-USD",
-      "last": "49,008.73",
-      "lastNumeric": 49008.73,
-      "changePct": -0.062,
-      "change": "-0.06%",
+      "last": "47,339.00",
+      "lastNumeric": 47339.0,
+      "changePct": -4.008,
+      "change": "-4.01%",
       "source": "Yahoo Finance",
       "priceType": "SPOT/INDEX/REFERENCE",
-      "comment": "Relatif datar / tertahan",
+      "comment": "Turun dalam ±24 jam",
       "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD",
       "referenceSource": "Trading Economics",
       "referenceUrl": "https://tradingeconomics.com/commodity/bitcoin",
@@ -266,6 +267,673 @@
     }
   ],
   "news": [
+    {
+      "publishedAtWib": "02 Jan 2027 02:49 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Nigeria Imports of articles of jewellery and parts of precious metal from Uganda",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3dVVEpkR2xqaEJlc2R3TFRPM3NESUJlSkpQakdZWDNPcU00dmRRMXRaQjUtSGdhbGJvd1RqQ0NfY2I5T0hSbXRPbWRiVWh0TEdjMW9PZ05ldmVrd1pUWUlPbjRBeUo1bGgweTJCVlpMWmlBQ3poR3NUUWNiRDlTbGtSampiMzFBRmVPN2tlMDk3TERRWUk5TW9R?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 02:49 WIB",
+      "source": "Trading Economics",
+      "category": "Geopolitik",
+      "title": "Tanzania Imports of mechano-therapy appliances; massage apparatus; ozone therapy apparatus from Iran",
+      "titleId": "",
+      "impact": "HIGH",
+      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
+      "assetImpacts": [
+        {
+          "asset": "XAUUSD",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Silver",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Brent",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "WTI",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "US equities",
+          "direction": "↓",
+          "response": "TERTAHAN"
+        },
+        {
+          "asset": "Bitcoin",
+          "direction": "↓",
+          "response": "MENGIKUTI"
+        }
+      ],
+      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNeHN3dWotVER0aFdZNERoWHRucGdpTmZEV2NyaG5WZGhQY25DMzR6bkdyS0s4UEFaOWtfR1E2cVFlME1UZnlNU3BpVHdOSUdJZ3ctQ3FqQTRLTXN2R3JGdlFRdHpMMmszM1Rsc1NUYlBiUklab0tCRng2MkNGbUtwdG04V1ZtREpNNV9tN3VQRXBmMXBuaG5TR3k4TkNpUU03QTllTmVaNGN1bS1rUEFXYVRYU0hHUUpSbG5oLS1QbUhiOEIweGZRRGJGQzZLUk9NZXhVWXpJR1l5VWJFUWVhQ2V2a2l6eGx1dk5qWFJqM0JKUHNZTXZROTZBMHc2NkNwSVFYOGlTdk5MSHlWMUlUaVE0WnphNW8?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 06:26 WIB",
+      "source": "Reuters",
+      "category": "Geopolitik",
+      "title": "Blasts hit across Iran in apparent resumption of US strikes",
+      "titleId": "",
+      "impact": "HIGH",
+      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
+      "assetImpacts": [
+        {
+          "asset": "XAUUSD",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Silver",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Brent",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "WTI",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "US equities",
+          "direction": "↓",
+          "response": "TERTAHAN"
+        },
+        {
+          "asset": "Bitcoin",
+          "direction": "↓",
+          "response": "MENGIKUTI"
+        }
+      ],
+      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "publisherUrl": "https://www.reuters.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 02:04 WIB",
+      "source": "Trading Economics",
+      "category": "Komoditas",
+      "title": "Malta Exports of soybean oil and its fractions, not chemically modified to Burkina Faso",
+      "titleId": "Malta Exports of soybean Minyak and its fractions, not chemically modified to Burkina Faso",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3l2Z2ZTTDQ2bi1XRExvVmxZNTA0YzdzcUlSWGdrMWp3WWQ0R1E4ZTJJN29sT1VsVjhJWjRRVDZWcl94NEt1eFBieXhSczc1SnFJMUM4UC1GeFRLWjhOQzJrYnk0aEVOUW9Rclh2c0VJQVVLTmVqS183RV8yRE1sbjdrekNmMXk3MTFFeUc4V2VjNHQ2VzYyZHVxbVZ6QVdqeUE4?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 00:53 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Zambia Imports of other bars and rods of iron or non-alloy steel from Panama",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEdJWkhFTmRHelBRMjJ4eldQR2RncEc5QnJHdXJmdFFIQkllY0YzWjZhZEh3aTdoVTFRc2dpc19rcF9SRUNxQUtRTTM2clZ1dlBNa0RTSHNHR3h1dnhtendCVnJCRmNDVEhJUmsySUxnRk1yTk1BNUxUTXo0Nl9mQ2JrbXhuVkd1?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 06:10 WIB",
+      "source": "Reuters",
+      "category": "Umum Trading",
+      "title": "Hungarians hold candlelit vigil for slain Roma girl",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5",
+      "publisherUrl": "https://www.reuters.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 00:51 WIB",
+      "source": "Trading Economics",
+      "category": "Geopolitik",
+      "title": "Mauritius Imports of leguminous vegetables, shelled or not, frozen or chilled from Israel",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUEpialQzTTN0eXBrbi1iQVBiRXRMSDhyTTRGQnprSHpER21Da0FER3Y2bmw5SmJDaWJQUXZLelZwMGdoOUtTdmNTc203ZFdKRFF0N2stQ2JXVGFJUmw5S3paYUFOQTNkNmtseHhsRlpiOWtpSGtSajFXMmU1R1pBMjBJZk5YLVJxWEI1RTFCOHN2bFZkWmxsY2ZuSlo?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 00:50 WIB",
+      "source": "Trading Economics",
+      "category": "Yield & Obligasi",
+      "title": "Rwanda Imports of waterproof footwear, rubber or plastics, bond sole from Nigeria",
+      "titleId": "",
+      "impact": "MEDIUM",
+      "analysis": "Yield Treasury adalah driver penting untuk DXY, XAUUSD dan saham. Arah harga perlu dibaca bersama sebab pergerakan yield.",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQendxNmRnWThxMkFnNmI0SHlFQmJvMkRVd0Z2RFBhbmwwX19YWXZKZU9Ia1lXWEozUUM5bDhDVzdFczQtQUZZcXRpS3IxWmpQQ3IxTElkTFhQOFZKZU5RbG9DWFZZYlFobFUzN0hOaTRKeTZqaDF0YlppcmVPSUJIZ3lGU1JjSms3T25sVXRuQ196MnlyWXpkczdsZlJvdw?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 06:02 WIB",
+      "source": "Bloomberg",
+      "category": "Geopolitik",
+      "title": "US, Israel Launch Fresh Air Strikes in Iran, Axios Reports",
+      "titleId": "",
+      "impact": "HIGH",
+      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
+      "assetImpacts": [
+        {
+          "asset": "XAUUSD",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Silver",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Brent",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "WTI",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "US equities",
+          "direction": "↓",
+          "response": "TERTAHAN"
+        },
+        {
+          "asset": "Bitcoin",
+          "direction": "↓",
+          "response": "MENGIKUTI"
+        }
+      ],
+      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3dSM3ZjQnZ1TV9pZFZtNW9sV3pBYzFIZ1BjUkJubWxGWnpiVy05N1NMSEFwWnZzbUhnVFB4YWVtUFloSGpvTEF5OFZUUlI2Q0lfZ0RrZ2EtWmU4d2FGeU8wMkZ4a0dpSTZrZEM3Z3FSMnRub3NlX01Rbkk4VHRvVk9yRHRiVzBHX2tmbndEbGJvUTNqTnVsQW0wdGFoQ0Z3UEE?oc=5",
+      "publisherUrl": "https://www.bloomberg.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 00:48 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Zambia Imports of electric accumulators from Serbia",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTWdaU29DUHB6czk4cWNDanc2dU93ZFVtd2JTeEc3SjhpM19kTGhBWFpfX2djc3ZRZDdCb2pFZTdGekRPdUVMZ1NxbmtEMGRMTDVrX0RZYkZCbXlfeE1lamhJZnlPYkYzNEVXMjF1SXVQTTFlNWV4MjdQb0JsZHB5alpIX3dLejBDb041ZEkxSGx3dDRJbVFoM3RjNm1vcjVaMlNYY2RXMA?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 00:26 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Faroe Islands Imports of electric heaters; other electrothermic appliances from Egypt",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODZXU2xWSklaTkpoS0l3RFNCay1MczQ4cU54N21Mb25fSzJ1Q2F0UDdINTFBU2w2eFlyTUtlZ0VwVzVnUTJScHdFUFFMbGFGOWxMV21hMFZ5V3NxbDU2NGxmdFVlRGZDMVZQblJfLVV3S3VyUFJiYWstSkd4ZW1SLXZzVGJTVUFlZGNLQnB1QWxFQ2h3d1BobHdGdVdnQlQ2aHFHOTQtYTZsOHNIYW9j?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 05:56 WIB",
+      "source": "Reuters",
+      "category": "Umum Trading",
+      "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5",
+      "publisherUrl": "https://www.reuters.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 00:26 WIB",
+      "source": "Trading Economics",
+      "category": "Geopolitik",
+      "title": "Namibia Imports of hardware, fixtures, castors & parts, base metal from El Salvador",
+      "titleId": "",
+      "impact": "HIGH",
+      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
+      "assetImpacts": [
+        {
+          "asset": "XAUUSD",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Silver",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Brent",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "WTI",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "US equities",
+          "direction": "↓",
+          "response": "TERTAHAN"
+        },
+        {
+          "asset": "Bitcoin",
+          "direction": "↓",
+          "response": "MENGIKUTI"
+        }
+      ],
+      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc3NneDZqQ1pwdmxDM2J3T2VQUjZkX1hNaFhJeDUyOXNPTGsxd0wxbTNXMk1QUXNtVHVjT3BjOTJBc2tQOVlNZTVvdG8wRFFQRkY3eDBhTDZfZDQweWhSSDJ1Um1MLVplclllM051SFlsenA4THc1M1pZX0p5R21TZlZVWjJYR2w4TlV3QU5xa3Z2UnM1WTVMb2g1TC10cm1z?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 00:17 WIB",
+      "source": "Trading Economics",
+      "category": "Komoditas",
+      "title": "Liberia Imports of animal or vegetable fats and oils, hydrogenated, not further prepared from United Arab Emirates",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3NPMmxTRElQU1g0cWlnNDVleXZCT2ZHd1Y5RDdZcElvZlJCenVxWGR0RmJqYTRHWmdYLTU3ZVRtc1pCR3cyOGJiMGpYd09xTm1ENFkzaXVjcjlSaDlmR2RWRUc1cDdmM1BINkl6ZGc2blFTV1hTRDdwTXM1bXl1dmdTVnlpZnM0cEx2Z0JYNlFGSi1nLWZpVnRiQlRYbFZ2Q2hn?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 05:48 WIB",
+      "source": "Reuters",
+      "category": "Geopolitik",
+      "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+      "titleId": "US, Israel launch fresh strikes setelah Iran, Axios reporter says",
+      "impact": "HIGH",
+      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
+      "assetImpacts": [
+        {
+          "asset": "XAUUSD",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Silver",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Brent",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "WTI",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "US equities",
+          "direction": "↓",
+          "response": "TERTAHAN"
+        },
+        {
+          "asset": "Bitcoin",
+          "direction": "↓",
+          "response": "MENGIKUTI"
+        }
+      ],
+      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
+      "publisherUrl": "https://www.reuters.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 00:15 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Zambia Imports of tractors from South Sudan",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnlQaVpQelRZQ3BEMzJtY0diRFNYQkpVOGRXN3FHTHFyVmU5aHItdXlhNUlzM0xhWWZKZmFzZlNkd0YzYmlqbE1YV3pldmdjSEs3cW13YU14YzZvVDRoM1JvMzlfS3ppVkJPOG9mVm9ENGtFdGEtbWM5cU5FcnotR0wzRDNfMkY1?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "01 Jan 2027 23:46 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Malawi Imports of electric heaters; other electrothermic appliances from Latvia",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWEdvOGJFOUZjb3ZvbkYyTXZPWFJSanJldm1DTDFrSzVPeWtWWWN2cHYwY0ZQb1RBblRYS3FDa2pEcDhMX1FnNFNjemQwOWZNajNtaVFkUFlDNWI3WU9XQnowd1BoU0UyRnBmeWFPYVYwZWxDeEZqeExiXzF6R1hhaEhQbGZwbUVaeGRlRmU4VUxndE5FTGZYUjJOWXBFM3lsU2t2MWw0NA?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 05:45 WIB",
+      "source": "Reuters",
+      "category": "Umum Trading",
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "titleId": "US chip curbs setelah China set to become law, risking renewed perdagangan tensions",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+      "publisherUrl": "https://www.reuters.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "01 Jan 2027 23:12 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Namibia Imports of organic chemicals from Cyprus",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8ybnJXcGlBOEYza3VrQk9NV1pkZXJRUUFaZHhURTRGTXdnYTR2eTI4SUNnbndYZzRTdXpHanNTYVhrTXBnTEhzWFhKQjZTUDM5TXhrMFljLUhFa0hjZ0RhckljQnRTX3BMNU9sa3JOQ1J1QkVjdTNucQ?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "01 Jan 2027 23:09 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Faroe Islands Imports of dish washing machines, machinery for cleaning from Norway",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbHJRTjlETWx4VXA5YUNqUTdHR0IwUFF4VHdiYWJNU2U3SUF0NXNTOXd4eXowUU5ZbE9vY1RkczZlQ2VSMGFobk9BTUxad3RERjFlX1FCenBnV0tDc1NnMklGTmlTV1JKemlVQzQwalNFNHkyNXR2M0pFa2oxSWJjZmZ4dDItZGZZOHdjclNlVUxKMktpU0lsUUZrZVdweEpfVV9Ucg?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 05:42 WIB",
+      "source": "Reuters",
+      "category": "Geopolitik",
+      "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+      "publisherUrl": "https://www.reuters.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "01 Jan 2027 23:04 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Rwanda Exports of petroleum jelly, paraffin wax, other mineral waxes to United Arab Emirates",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkw1MkpkZmlOVm5nRkhadDhqQ0VWdzdfamVaWTlsN0ZVWTJFQV95S1dSRGlnV1laMkMxQUFKanVydC1pYW5yUmdGYTkyejhUYkFGNGF2TVpkVGJPVEpMaFhCVUs2dFVLWkJjQk1tZ1RzYlZ4SDhDRlR0aWkxTTM4M1RjbDI5SUx4T2FLRXJnd3pDWVVoRTcxRzFpTEpTYlhtVzJadW1B?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "01 Jan 2027 23:03 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Papua New Guinea Exports of electrical, electronic equipment to French Polynesia",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX19MU1RwSnU4d0RrbGZhdW5lNUk1X1IwY3JaRDkxcDZWdnFvU0pXYldZbWVsR0VycXkyZ0wybjItU0hnWDVUcUFsN0NybHZsdzZLaUtxYV9LUTNEWFdQaFFGeEdHc3lzcTMzOEVQYUl2UWhueXZZcHVzcnBpU19EcHNRQ2drVHVTcmp6Yk1mWThUSlpSUkdVQUVKWjhscnZScXdZZw?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 05:24 WIB",
+      "source": "Reuters",
+      "category": "Geopolitik",
+      "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
+      "titleId": "Sundowns’ Brazilian forward Sales dies setelah training-ground injury",
+      "impact": "HIGH",
+      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
+      "assetImpacts": [
+        {
+          "asset": "XAUUSD",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Silver",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Brent",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "WTI",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "US equities",
+          "direction": "↓",
+          "response": "TERTAHAN"
+        },
+        {
+          "asset": "Bitcoin",
+          "direction": "↓",
+          "response": "MENGIKUTI"
+        }
+      ],
+      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5",
+      "publisherUrl": "https://www.reuters.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "01 Jan 2027 23:02 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Macedonia Exports of air conditioning machines to Lithuania",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVXltSTNuVm5HR1R0LXBzV1UxNEczSjk2dXZVUHZ0aGF0R21iZGVyQi1FbXFHTF9oUmthTFluSElGcnhtU3I4M1htYVpSQktLWlhnU2p0V25rbFNLal9NM2REeWpVT2lIMUJROUpucDZTSWpuTlV3VXo1YkpadFd5Qkt4Z19wbnZJQjhrdzB2R2ZDeFJiWHNXRGkxaHplUzA?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "01 Jan 2027 22:59 WIB",
+      "source": "Trading Economics",
+      "category": "Komoditas",
+      "title": "Jamaica Imports of sunflower-seed, safflower or cotton-seed oil, not chemically modified from Netherlands",
+      "titleId": "Jamaica Imports of sunflower-seed, safflower or cotton-seed Minyak, not chemically modified from Netherlands",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmpiWURVcm45NUFNaHdPS1JXLVlRYzVRaWhHYzVHaW5QWXhnNmxRRHl1UTRhcGkzd0hJUGJQOFhIbEgyRi10dWY3MndQbGxIWWEyZzQxZ0tyUEhjVWxMMk1kTktVOXVCR2JDdXJEU1VMOFNwTzZTWDBIWDV2dDJELVpTdnE5WFJaWjJfRDJwd3p4Q0luMW52Yk1OQWttWF9HSERoTHdfLWYwdUNLR2xtZmdXbHFUc1l4Slc2eg?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 05:16 WIB",
+      "source": "Bloomberg",
+      "category": "Geopolitik",
+      "title": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
+      "titleId": "Trump Says Nothing Imminent setelah Iran di tengah Worries of New Strikes",
+      "impact": "HIGH",
+      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
+      "assetImpacts": [
+        {
+          "asset": "XAUUSD",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Silver",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Brent",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "WTI",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "US equities",
+          "direction": "↓",
+          "response": "TERTAHAN"
+        },
+        {
+          "asset": "Bitcoin",
+          "direction": "↓",
+          "response": "MENGIKUTI"
+        }
+      ],
+      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnZGa29RQ3VlT2llQ2RrWUZ4Nk5jbW1Fcnhzckt2cUdERDl3cndQMk9JOUJmQ280TmV5UHlBWGxkdlYwN3d0dkNsd3dveUJuTldkWDNWdjZKZkk0SWxNRHYwTDRaZmxrYXdPcWU5b09DbVM3M1FnUVFaMmFGd2JTS2p0cEhKQ0ctU2Jva0puV2ZPRERWUENkTk8xLXlEWUs1a24tY1hsSFFycHlhcGdORV9QRVFldw?oc=5",
+      "publisherUrl": "https://www.bloomberg.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "01 Jan 2027 22:29 WIB",
+      "source": "Trading Economics",
+      "category": "Geopolitik",
+      "title": "Zambia Imports of edible vegetables and certain roots and tubers from Russia",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTG1VVGdKbE5TWjM3REhGNzd2TlZnemQ1RFN3REtwNlVSbVdWUXNHSGhaWlV1LXVrR19ieXRiSHRXcERMLWRUcmpIRXZfa2l4S19rR3B3SE9ENkJMLU52cnM3RW5uMjQ2Sk5uM3JCOXRmTjNvME9YUTNFelhDSElwZGk4ZFJHTTFJSkNKWVkxanlYNDg?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "01 Jan 2027 22:29 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Ireland Exports of ginger, saffron, tumeric, thyme, bay leaves to Luxembourg",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjQyQ1JkUG5vb3VxcGxrM1kwYVZDbTFtZjNWZml0dFVmbzZWWlN4RWtnc2l3eDQ2dDdtVTVDMkR0VFRNU0VzM0FxOFl5MVRXTlVMTTUtVHdTY3ljOUVGX0dHV1VpSlpsZ21ab2NqWlk3ZUlidFQwNVVwVHNzZWVBRm9SQ3hub0FEcEduWHpNSno4WURyQTJHOEN4cw?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 05:12 WIB",
+      "source": "Reuters",
+      "category": "Umum Trading",
+      "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "titleId": "Cuba, Nicaragua depending setelah China for drone systems, US intelligence says",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+      "publisherUrl": "https://www.reuters.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
     {
       "publishedAtWib": "01 Jan 2027 22:26 WIB",
       "source": "Trading Economics",
@@ -279,6 +947,36 @@
       "contradictions": "",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SSnBtZU5jOXRrTlE1Y3JIbUFka3FSOVVqQllTYm9TaXdtOWJvVklIUnpSaW55YjZPNE5rOEN0RGVra1BVMDYtc0pLUXB4MGZ0R2RCeTlKTHFSM01IMFdNLVluN3JkTFBrVnpZLVI2bEpxQmptUmdhcVJn?oc=5",
       "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "01 Jan 2027 22:25 WIB",
+      "source": "Trading Economics",
+      "category": "Umum Trading",
+      "title": "Papua New Guinea Imports of organic chemicals from Nigeria",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVnJMT25GaVBtR0hRQjhvQmdNdHlEQUhPMVN3a2xDTW82ZlRDM3huUGt1ekRKSUFQcVFsMlRHU1V1Z2FjYm9MWU5vZHJYVURNaERXSDhpcUxWbS16bl9EWExlVWpLMkFwTk1NbWJoanlrSnpEZjk3UUNFcmk3VDdMa0FqUUFVdw?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 05:06 WIB",
+      "source": "Yahoo Finance",
+      "category": "Yield & Obligasi",
+      "title": "3 Stocks Riding Higher Cash Yields in U.S. Money Markets",
+      "titleId": "3 saham Riding lebih tinggi Cash imbal hasil in U.S. Money Markets",
+      "impact": "MEDIUM",
+      "analysis": "Yield Treasury adalah driver penting untuk DXY, XAUUSD dan saham. Arah harga perlu dibaca bersama sebab pergerakan yield.",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWTMzWUJGSXFWT2hPVm45amM3VDI5T0R3bHRxY0wtNmxUY3lHN0dYdXNIUlVSSndNS0MtcVV4N0IzUFdqUlhwLWpUa3dGNl9XcWlCTXRZbkZEUVQ0OTUwaHF4YTBRQ05sX2JubTFUSzFMSG50Z0taaEtUQmFhNTFrMjFwam0zZ3o3REc3Q2dIS1B3NVNodDQ4?oc=5",
+      "publisherUrl": "https://finance.yahoo.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
@@ -297,856 +995,283 @@
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "02 Jan 2027 00:51 WIB",
-      "source": "Reuters",
-      "category": "Umum Trading",
-      "title": "Cuba says drones built at bombed military site were strictly for defense",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
-      "publisherUrl": "https://www.reuters.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 19:22 WIB",
+      "publishedAtWib": "01 Jan 2027 21:40 WIB",
       "source": "Trading Economics",
-      "category": "Yield & Obligasi",
-      "title": "Zambia Imports of waterproof footwear, rubber or plastics, bond sole from Saudi Arabia",
+      "category": "Geopolitik",
+      "title": "Fiji Imports of tableware, kitchenware, other household articles, toilet articles from Sweden",
       "titleId": "",
-      "impact": "MEDIUM",
-      "analysis": "Yield Treasury adalah driver penting untuk DXY, XAUUSD dan saham. Arah harga perlu dibaca bersama sebab pergerakan yield.",
-      "assetImpacts": [],
-      "priceResponse": "",
+      "impact": "HIGH",
+      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
+      "assetImpacts": [
+        {
+          "asset": "XAUUSD",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Silver",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Brent",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "WTI",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "US equities",
+          "direction": "↓",
+          "response": "TERTAHAN"
+        },
+        {
+          "asset": "Bitcoin",
+          "direction": "↓",
+          "response": "MENGIKUTI"
+        }
+      ],
+      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdzkzdmFvTEZrM1F0U1ZaNjFIMzhaSjR1MHBDdndSR3VaeFBsUmxSdVF1c1E2OWNzZkU2XzVMZWFNbnh5ZEFjcnc5MXE0R1RfLVRiRUROTmJqZHNfejRtWm51WFNHaXdQVlBQRHVWVXJZT2RqcTBYX1lub0M1amxvQTVkVUNWRlBLbm5YV1NCckhCUXNUVWMyVE8zWDZ2dWlHaTRNcg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdi1KNlV5U3J2MndiOHh3bTUwc1lPVHE1T1laaTAydG0wV1VKWDl2bDNPY1E2cEtRNVE5ay1KS3BJc0FTSkU0ZnBDSWZJQ2VVMjdFZ3RpTkROeXJNcHlkM0VoZ1hxMnNMV2taZEluYUFURWdUM0VyMjJlU095Z0Q0bkZxaGUwclUxekE?oc=5",
       "publisherUrl": "https://tradingeconomics.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "01 Jan 2027 18:39 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "The SENSEX Index Closes 0.01% Lower",
-      "titleId": "The SENSEX Index Closes 0.01% lebih rendah",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LaFAxRTl3eHU0WXQ3QTh0eUk5MXVfbzhpYUJTZWh0X00yV1ZQMy1PWTQ4RUZnM3pKbXNSUURRdFlKRVJaMWVadnc3QWo1Rko3djlOcXlEZ21RV1g2dDdrU1k2Nmh6dDdIWDkw?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "02 Jan 2027 00:29 WIB",
+      "publishedAtWib": "02 Jan 2027 05:02 WIB",
       "source": "Yahoo Finance",
       "category": "Crypto",
-      "title": "Has Buying Bitcoin on New Year’s Day Historically Paid Off?",
-      "titleId": "Has Buying Bitcoin setelah New Year’s Day Historically Paid Off?",
+      "title": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000",
+      "titleId": "",
       "impact": "MEDIUM",
       "analysis": "Headline crypto terutama memengaruhi Bitcoin; spillover makro meningkat bila bersamaan dengan perubahan yield/likuiditas.",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGRLVGlXOU9wWUZldVB2bXN0S0tYdXRadDlzYWJ4QTVZZzFvcFdfRnBkOE9EZVNXdHQxVUFSSVBlV1AtMnNwU1FiVFBSVUFNRmtUZVNiRXNFdDRnRlhZSWJUQmJTaUhJRGFmOUIxNTZWbGNXRFVFcXNPYW0wa1p4R0xpWlRkdmpNMzBxdmtodTE2UEs4YTJ4WmRSZ1VoWjluTW5r?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0RINHpWVXB3MWlxWkFodVRGSGd5Z2xScTRnWC1xUHJwYXBnMHlUbHptZ2JCQjJsbS1vQi1zdl9ucUtEQ2wyU3JnS1p0WWRPdDZ1Qll3c1ZJRTJWQjVPRWVnYXhOV3ZJNUd1X1JqOVBoQU9ZUGtqeGxFUzFEcFp5YnNabzZ2bk5za21NcHZWeGhmdlhFSGhRb1lfVkhkdw?oc=5",
       "publisherUrl": "https://finance.yahoo.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "01 Jan 2027 18:30 WIB",
+      "publishedAtWib": "01 Jan 2027 21:38 WIB",
       "source": "Trading Economics",
       "category": "Umum Trading",
-      "title": "Contact",
+      "title": "Liberia Imports of steam turbines and other vapor turbines, parts from Croatia",
       "titleId": "",
       "impact": "LOW",
       "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVnF5U0FWY0VnWXJDMzU4OFljWlF6elBOeDgxWlVIbWc4cGpFVWlyU0pWNkVuZ216WVhNazF0Ry1MUXplWEFMa2FrbFJYNFBPYXZqenI4bjhlWi0yQ1NkdWt6LUI1RU9teGVUeDZwZVdwUC1nOGRpQzdLa29oajNTenhQRzUxNXFLSDlVcVB3?oc=5",
-      "publisherUrl": "https://billing.tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 17:27 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "Macedonia Exports of t-shirts, singlets, tank tops, knitted or crocheted to Argentina",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYm9CRFhhUkxONlJlM0dOdXpfLXY5ZDFUUU5teUU5Tkg4cDRpNGhVeFlFcjNycThBQko0eFZ3Zmh6QVpkamxwTGdiNFN1ZmlEMWctYTdrUGdCMVRkT2RhNmI3dHgyM0tTUldlV01idHFKdWNzZ0xDaE0zN3hxREh6YUFoRVg5ZXl3NGFzZlBQS1dpc0pLWFRWVld5Vi12ZG5t?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSGVEYzJVQW1rR3JjYXBMRlQ4OEI1T3Y4M1F4Y0txMUxCWl9RT3Z0bnNWUnZYVjRyY05aNEpiVUR3Z0ZhN0RjQVlENjBSeHhNT2xqeDVQZ201c2xNaFhKSS1tU3JNQjB5WVQ2cUFLU3F2MnZ4S2M1T2QwOWY1NDNSdWoxRDZkWlFsTkZTODZQRW5BZw?oc=5",
       "publisherUrl": "https://tradingeconomics.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "02 Jan 2027 00:13 WIB",
-      "source": "Reuters",
+      "publishedAtWib": "01 Jan 2027 21:36 WIB",
+      "source": "Trading Economics",
       "category": "Umum Trading",
-      "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-      "titleId": "Cuba, Nicaragua depending setelah China for drone systems, US intelligence says",
+      "title": "Montenegro Exports of plants for pharmacy, perfume, insecticides to Bulgaria",
+      "titleId": "",
       "impact": "LOW",
       "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS25MYkh2MENPYjRNOEQ2cWhxaFZ2T1BYSzZLZmFvVjJ4R2ZTMWFad3RLaTNBLXV0cjQ4Rm9BWjFxYU13cjcwMjc5aHhUcEJZUXBtaDJpV2RkQU4ybnBCMzlJM2Q5VUVHZmJmcDd4dzhTd2p6bVM0U3VvdHF1WHFTWDdWb2E5OUZfcXNXSjN2b29XamduY1N1Rg?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
+      "verificationLevel": "HEADLINE_METADATA_ONLY"
+    },
+    {
+      "publishedAtWib": "02 Jan 2027 04:39 WIB",
+      "source": "Reuters",
+      "category": "Umum Trading",
+      "title": "At least 29 members of Colombian armed group killed in bombing, president says",
+      "titleId": "",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1ZnT1Y0ZkNVT1R5YXZzWTdZN0F5cE5fWUZ6S0JENXN4V0p3Q0w5YllEN2k2THJhVE9MWlFaVzQ0YWJQWEo2ZzFfMjgwcVJteHUwQ2gydFducjBPYVRJc0IwNXZhS01lcXpPNzQxT09CWlFHZnlmaW5GNWFlQmhmZWJiejMyRzJ6SzNaNF9RTksyeTZEaGZCUm1vczJrckwwdVFHVW02dHR2OG15NDY1WF9sSWxKMDltVFE?oc=5",
       "publisherUrl": "https://www.reuters.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "01 Jan 2027 17:26 WIB",
+      "publishedAtWib": "01 Jan 2027 21:33 WIB",
       "source": "Trading Economics",
       "category": "Umum Trading",
-      "title": "Zambia Imports of bases for electric control or the distribution of electricity from Estonia",
+      "title": "Uganda Exports of printed books, newspapers, pictures to Latvia",
       "titleId": "",
       "impact": "LOW",
       "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT3hnQ0ZMSmtSRVVjSk5jNWhTUHlRYzQ3NmZ4dFVnZGNSZ2thQzVRY3p5VmVka2RVZC1BNEtWS0FsckxIODYzVnZUa2NuMnE0S21zUzNzMnZObV9HQ3c0OU1qRVp5RlpFRWdFSXczeWZpLXA2RUpLakVOZkExaU8yMlhaanFCeElSNnAzckZ5blBSX3Y4a0pjYg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTjFFSGRtVWE4QkpUMnVsQmM3aEs5VllFdjZmbkNUTlZ2Wml5OXppamZCNlFvRVY0QUZQRFgxeUM0M3pOT1F5S0NoYlpFUXZPX1FZeWhkMnZ5QXczY0ZzZVJvTU1RREJUTWltellRbE0xVUI2VVNCRk9tNzBuZUtuNWNPMDdlRm5WekRlaQ?oc=5",
       "publisherUrl": "https://tradingeconomics.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "01 Jan 2027 17:26 WIB",
+      "publishedAtWib": "01 Jan 2027 21:30 WIB",
       "source": "Trading Economics",
       "category": "Umum Trading",
-      "title": "Montenegro Imports of artificial graphite, colloidal graphite; preparations based on graphite from Spain",
-      "titleId": "Montenegro Imports of artificial graphite, colloidal graphite; preparations based setelah graphite from Spain",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcTRLR29pdjNBbmZRbU1tM1E2VU9pWDdIelhkVnowYnFKVlpta3NKQUExNDFkZ2pZRGJGd2NDaEFmT0Z5OTZEU2pEX1VNQmk1cWlReGVERWd5aVNSUG4zekFONmpzMlhLMXlhQ1p6Tmd3cC1aTE5lOUNxaE5aaXhIcVg5M1BoS3RRSk4tMlM3ZFRzYlJwRHVfUHE4Tl9TcFRRRGVKcHdESng?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "02 Jan 2027 00:08 WIB",
-      "source": "Yahoo Finance",
-      "category": "Saham",
-      "title": "3 Rare Earth Stocks as US Supply Chains Shift Away From China",
-      "titleId": "3 Rare Earth saham saat US Supply Chains Shift Away From China",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU3B6bWk0eHlNQTF3VXRWcWZxNWZpV1pqWkt4SU5WNTRVVEhObnVzcE1FRVY5YnZHSEVLNmg5NW1SLTRyVHB0R29Oa0tCc2QzX1NBMEtaWkt6ZkZ0NUV5NEt5MDZPY1A5QW1TdlRUMXludWhkLVIxc0I1RHV0LV9ZellQY2gyWXlWTXg5SE54dFI?oc=5",
-      "publisherUrl": "https://finance.yahoo.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 17:23 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "Zambia Exports of tobacco and manufactures tobacco substitutes to Moldova",
+      "title": "Bahamas Imports of fork-lift trucks, other works trucks with lifts from Czech Republic",
       "titleId": "",
       "impact": "LOW",
       "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcW9zSm00WkJnenF3b2luU2todmxFcUJuM290LTVicDlkbmVMb2laZzRua3podFZQUExDOVh0RUhiYW5zZGJsWE12eHZiN1RnWXRKcWV3elJkTVBYa0ZzVFNmaTRDTm8wd3FBN3V2LXVGcC1jUFpWbGxkWDg4ZDZIblItWnNLYkJ6Q2NRZkVDUXk4R2xSOU53?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSjk3N0dGWTdRX3dzMEp4U2ZTLUQ1TU1kWDRLTHFNdFRzbnZFS1FvT1ZlWkY1VExvTDZYVjYxcWNEZlhjYWpLWkhIdldDS0JNYVlFeWlBNGhsYUNpb3JKSGJEcmtIQjl4cXVYeDRPR1VLajg2UFp6WEF4LVBvR0JYaUFMRWkydzJXSGtCQ2JmMVdEdmFORjJ3SE1iWQ?oc=5",
       "publisherUrl": "https://tradingeconomics.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "01 Jan 2027 17:19 WIB",
-      "source": "Trading Economics",
-      "category": "Komoditas",
-      "title": "Barbados Imports of nails, tacks, staples, screws, bolts, nuts, of copper from Estonia",
-      "titleId": "Barbados Imports of nails, tacks, staples, screws, bolts, nuts, of Tembaga from Estonia",
-      "impact": "MEDIUM",
-      "analysis": "Tembaga sensitif terhadap ekspektasi pertumbuhan global dan permintaan China; konfirmasi dengan DXY dan risk sentiment.",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR3FDT29JSUZobmt0T3pOajJLbE1pdUVPelo0M20tbmVhaXdQR29xTVRYWVlFQW1pT1p4Y3U5NUtZVDlpYUtSclJ0dDJ5cFZiV29rZ1N4ekxENHQ5WTV2SGZFNzlsUmNmSFVtZHhoZ3dQTDF1LWtUemg2VXp2VEZKWGp5S0dGdUtTalljYkNGaw?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "02 Jan 2027 00:07 WIB",
-      "source": "Yahoo Finance",
-      "category": "Geopolitik",
-      "title": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit",
-      "titleId": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 saham Could Benefit",
-      "impact": "HIGH",
-      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
-      "assetImpacts": [
-        {
-          "asset": "XAUUSD",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "Silver",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "Brent",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "WTI",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "US equities",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Bitcoin",
-          "direction": "↓",
-          "response": "TERTAHAN"
-        }
-      ],
-      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
-      "contradictions": "US equities melawan tekanan fundamental rule-based",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVXVtYmdMX3BFMVVMaFlMa0t1NmtaYXlBSmRPVTQ2Ti1PbGMzbjhBa1pVcWdhd1FPUldMMWtfQkVHc3k5eVFRRGEyeEpSU2xscHo5Wi03RWZNX2J2T0NoZEFTTGtQelRDQUhOZ1NZV3VRbVZobjlyNHNWX2VIOGlocVhSMU83Zk5UUDNNXzNjU00yZUV4OGQyOHNKMkpRaGRKb2pqdw?oc=5",
-      "publisherUrl": "https://finance.yahoo.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 16:33 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "Zambia Exports of cut flowers and buds for bouquets, prepared to South Korea",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTJLWHJHQ3dLT25idy13aVJCOWEwYUdmX0x5LVZ5ZVk4a0ZNUDRZbzlxUXR1UFQxcURnLVVjSWVBamg2YXpNcWJMbklJTFNMZ2RsTGJtdXUzZFdwMDFiVmxEcEEtSGJ1eDNBWEEyTlN0UHBXZU1aOW9uQ0JVSHZZb3J2TDdFXy1KZFhwMjRfZEJYeEE?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 15:55 WIB",
-      "source": "Trading Economics",
-      "category": "Geopolitik",
-      "title": "Angola Exports of bombs, grenades, torpedoes, mines, missiles and similar munitions of war to Congo",
-      "titleId": "Angola Exports of bombs, grenades, torpedoes, mines, missiles and similar munitions of perang to Congo",
-      "impact": "HIGH",
-      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
-      "assetImpacts": [
-        {
-          "asset": "XAUUSD",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "Silver",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "Brent",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "WTI",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "US equities",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Bitcoin",
-          "direction": "↓",
-          "response": "TERTAHAN"
-        }
-      ],
-      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
-      "contradictions": "US equities melawan tekanan fundamental rule-based",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1I0Q0d1Y1lFNFltanNMZTZhTXVwWXJBVHFYamI1WjJlMllpQUFSaFEza0RKQ2lYYXlKcjByVUs1UVF2YmRSSUVUcWVuNlNBanRrc1ZvLVBRUWF5dUd6MzJsaU02eDY1a3hMN0drQWhDZTl1b2lYREdqYi1mVmJMNUNVcTFobzBo?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "02 Jan 2027 00:06 WIB",
-      "source": "Reuters",
-      "category": "Umum Trading",
-      "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
-      "publisherUrl": "https://www.reuters.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 15:12 WIB",
-      "source": "Trading Economics",
-      "category": "Geopolitik",
-      "title": "Burkina Faso Imports of bombs, grenades, torpedoes, mines, missiles and similar munitions of war from Ghana",
-      "titleId": "Burkina Faso Imports of bombs, grenades, torpedoes, mines, missiles and similar munitions of perang from Ghana",
-      "impact": "HIGH",
-      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
-      "assetImpacts": [
-        {
-          "asset": "XAUUSD",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "Silver",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "Brent",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "WTI",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "US equities",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Bitcoin",
-          "direction": "↓",
-          "response": "TERTAHAN"
-        }
-      ],
-      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
-      "contradictions": "US equities melawan tekanan fundamental rule-based",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObWVfUTUtVTRGcEJZT1N5TTNDTFZVTDBmNTZ5X3I5SzJpWUF0T2F4UHp6a1gyU0lTbklQemdtQlRvX1dJNEVrMUg0bmRVT0lxVUZvSUlZZk5rTU1BWmhGMzh0UFFRekFldV9fa29yNFU4dnhwOFVTR1FrOVdNMUdDR1JBWGx3a1dkOTBUR0pUTko?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 15:12 WIB",
-      "source": "Trading Economics",
-      "category": "Komoditas",
-      "title": "Faroe Islands Exports of copper wire to Denmark",
-      "titleId": "Faroe Islands Exports of Tembaga wire to Denmark",
-      "impact": "MEDIUM",
-      "analysis": "Tembaga sensitif terhadap ekspektasi pertumbuhan global dan permintaan China; konfirmasi dengan DXY dan risk sentiment.",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80VnpyZEsxVGQtWTBCZ1M5TTJoaDJIbm1STkNRckFtQmFwdHZKUkFoY00xcXFXMW84YWpUaUdHLWtOQ0dINFR5V1JYZlFDNWhVUWxKdGllNmVtOUNHalFCWmhiRHJVYm5fWWZZQTNsZk16NlFXQklwTl9n?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 23:56 WIB",
-      "source": "Reuters",
-      "category": "Geopolitik",
-      "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
-      "publisherUrl": "https://www.reuters.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 15:06 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "Chile Imports of vegetables (raw or cooked by steam), frozen from Jordan",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeU1OcGdZa0ZuNDVjMzdTQWQ1YVI5M1JfTWFPU25ESEhKN0FLMFVKZk13ZndFZmlfcEVXVS1ib3RNRjdPMnRlVEV5UXppS0JiNzJQNk00XzV1ZDJ0UTBUUG9QZ3N0R09BRllIWURSN194V2UzRDRHWExVTDNVdk9BVzBtTFFYcERtQ3BKZ2RkVTI?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 15:04 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "Zambia Imports of machine & appliances for testing the hardness, strength or elasticity from Nigeria",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY0djUXZUVUVnS1NUSHhURmlnQTBYajBZV0RwU01lODVSM3RhV3FiSXEtcUJkUTVlOUJqRXlNbU4xZkRQLW04d2NiS1JmQ2xNUzBYRHY4c3ZIeXlNUTg3RDRJMVYwb1p0NzJnS2VOSFVsVGFhLXhDdFZjNkt4Y3VqLWlObl9rU1JuZ2UtVnNHVC12Qy00a3RNWTNWWQ?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 23:47 WIB",
+      "publishedAtWib": "02 Jan 2027 04:17 WIB",
       "source": "Bloomberg",
-      "category": "Umum Trading",
-      "title": "Ik-Ju Maeng, MK Electron Co Ltd: Profile and Biography - Bloomberg.com",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
+      "category": "Geopolitik",
+      "title": "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
+      "titleId": "Burnham Holds Iran Meeting saat UK Government Evacuates Diplomats",
+      "impact": "HIGH",
+      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
+      "assetImpacts": [
+        {
+          "asset": "XAUUSD",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Silver",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "Brent",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "WTI",
+          "direction": "↑",
+          "response": "MENGIKUTI"
+        },
+        {
+          "asset": "US equities",
+          "direction": "↓",
+          "response": "TERTAHAN"
+        },
+        {
+          "asset": "Bitcoin",
+          "direction": "↓",
+          "response": "MENGIKUTI"
+        }
+      ],
+      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FU2tXbHpQbkFVVUNkeWJYSjVCdEJRYUhpdFRoWXRfM1p5S1lGdmVCSkVyMGRPVUlXZVVLSWdDRUwzUTNNVFZhdm5YMGJlQVhRSDZpQmphLVg0RGUtYnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDFRT3h4eU84ZHJ5a1VIUG4wbEZGR1JZcXhnX1lQM3Q0M3NLc3Y0S0ZBYUtZMmVGNE5ibk9oNm1OMXNON0NFcjNKNTMzN1J2ZE1HLS1ZeS1LODM2MXpRMVllbkszVVR1Wl9ISlh4a1p4b2xrdlBOS09pQXY0bDBHVmc2ZXE2N1czaWtKaGw2SVNEQXN4anhqR1NEekswUzFKR0YzdmtCeWVUWEZVOU01SS1jdFg?oc=5",
       "publisherUrl": "https://www.bloomberg.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "01 Jan 2027 15:04 WIB",
+      "publishedAtWib": "01 Jan 2027 20:45 WIB",
       "source": "Trading Economics",
-      "category": "Geopolitik",
-      "title": "Zambia Imports of sanitary ware and parts of iron or steel from Oman",
-      "titleId": "",
-      "impact": "HIGH",
-      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
-      "assetImpacts": [
-        {
-          "asset": "XAUUSD",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "Silver",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "Brent",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "WTI",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "US equities",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Bitcoin",
-          "direction": "↓",
-          "response": "TERTAHAN"
-        }
-      ],
-      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
-      "contradictions": "US equities melawan tekanan fundamental rule-based",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM0pjT3JZaXFuNUQ5azdtczZ6WU1mVkRDX1dsbENlYk5BbmZFWklaU1ZsY09JbHM5aVZiSllLQUpYZ0NlaHlFQThUblk2WEEwQ1A3N0hqZ3hjang0Y1BVNkV2ZGQtQkE3cUZqYzBWNDNJSW5wTDFLR3FORUJUSVUwaXZhaUFIQQ?oc=5",
+      "category": "Komoditas",
+      "title": "Trinidad And Tobago Imports of sunflower-seed, safflower or cotton-seed oil, not chemically modified from France",
+      "titleId": "Trinidad And Tobago Imports of sunflower-seed, safflower or cotton-seed Minyak, not chemically modified from France",
+      "impact": "LOW",
+      "analysis": "",
+      "assetImpacts": [],
+      "priceResponse": "",
+      "contradictions": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM182N3VCWURTbVM5ZEIwWUVLcFhGZlpBQ1F4MnFSc216YU5Wdlp6Z2RzNkkwVzR4VXpMeWx0a2lHQ0doTDBKNVdUU093aG5ZSG5neU1feW9CZkJNNDhDY2tJZ3p6XzUyY3Q2cW1lblVUdlBwV1I5VF9qaTFkUnNnV3BDemJGYVFLdnVrRzlnbjNSVXFVWTZvZHFaT1RYTGNpTEZCX2NLNmtUbHlJQTltZUJlQWhTTWF2dTRQcE5ldGw?oc=5",
       "publisherUrl": "https://tradingeconomics.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "01 Jan 2027 15:03 WIB",
+      "publishedAtWib": "01 Jan 2027 20:20 WIB",
       "source": "Trading Economics",
       "category": "Umum Trading",
-      "title": "Nigeria Exports of ceramic sinks, wash basins, baths, bidets, and similar sanitary fixtures to Niger",
+      "title": "Jamaica Exports of electromechanical domestic appliances, self-contained electric motor to Antigua and Barbuda",
       "titleId": "",
       "impact": "LOW",
       "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa3RHckFjS2dfWnYzRFc5RVN0ZjlMZVpaTDVKbVRUUVp4U25LSk9jNy1KVENRekRtZnNjTUYxMVBBdXFfbHh1RUNqTEhCa1JkT01MUkxTT1JIV3U2WFdpeDBUNVJ2V1NoSGMxS0NZa0x4Mmc0dGpVM1lSUnZfVE9DQzlsQmRIbGVOVVFsYXhsb2xnNU1mcWRWMmtn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPd1IwSHdUaVlOdEdYNnRBMkZYOU01OWJONFh5Xy0wSWhvYWFQUW9jcV9jS0M1djZGZjdrWDlTdERPR3VuVVo1azlrUElkaFcwYWVieU9sOEh0dGhXX3lwUGU0ajE2WnFJZ2tuRko4SHR4ZWN5RDRLenhMUjlpemROZHNlNHZJUGhzMDRHMldQUW5MMGNUaWpVZ2h1WWxLQWdVSEh6cXM3ZTBmOF8wTlpyMHYxSEFBVUZIcUI4UkM4dWZ4Vlp6ZVlPQ0ZrV3lYWXBDNDVXU2k4UFZJN0g0SWQ2bmQzNFhsTGttbmQyd1BBM2VqaGtu?oc=5",
       "publisherUrl": "https://tradingeconomics.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "01 Jan 2027 23:38 WIB",
+      "publishedAtWib": "02 Jan 2027 04:07 WIB",
       "source": "Reuters",
       "category": "Umum Trading",
-      "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
-      "titleId": "BYD ends 2026 saat Brazil's fourth-largest automaker, nearly doubling market share",
+      "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+      "titleId": "Winter storm batters California, spawns tornadoes, cuts power saat flooding threatens",
       "impact": "LOW",
       "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDlvZnFxR09FbWplMjFmTnRlQ3daV1Z4Wml5c0xZTkRHNXJZWnJmZEh5NnZhSWxHRnJQTmFXc0JNTTBjSWZBS3ZTR2NvRXpXblpZSjdFRWNBVTk0TmxSYzRHT011YnM0cW1aLS1Cb2U0YlBESnltZHAxcnVjMzJTS2p2Q1NSc2YxUEljUzhMT2UtallJbk9tZW9xTTFiS1BaTTc2b0Z4X2RaNkZvdFpUT2lDdGxqVWZwOExZZTJxV1h1djdLOG5hRzhOeXFULURDbHRBSWJ6Sk8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
       "publisherUrl": "https://www.reuters.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "01 Jan 2027 14:21 WIB",
+      "publishedAtWib": "01 Jan 2027 20:18 WIB",
       "source": "Trading Economics",
-      "category": "Komoditas",
-      "title": "Malta Imports of other oil-cake and solid residues from Canada",
-      "titleId": "Malta Imports of other Minyak-cake and solid residues from Canada",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX0I3dTdLZjhhVWFYaURDMlAzWG5KOG9EeXZrRXlKV3pMRkJ2bVZGZGx6eWJJU0xQMXJDLWZuNHJ1MnJ4MVFOeEE3UUtJaDNWVlpHcy1XX0hBcW1EZTRBdkN2VVNhMW15Z2JuUTRfc0hXSkdFRDd2dmhsZmRGLUtSN1lSSQ?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 14:19 WIB",
-      "source": "Trading Economics",
-      "category": "Komoditas",
-      "title": "Fiji Imports of oil seed, oleagic fruits, grain, seed, fruits from Ireland",
-      "titleId": "Fiji Imports of Minyak seed, oleagic fruits, grain, seed, fruits from Ireland",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX0IwaExnY1A4aVY0UUJsdzBpcHVMT1c4MXFoMUpqak1uTmhnSVVVVElMcXFtTDlyWld3MGZpbnE1MmNaeEJWWHNZT1VManpFS19HQnhiQVJSQ3ZLMFh4VUpvWU1CemlDT2ZzWDJ2N1JkZHJLQ0NZVzJoaU1QUnBLUDFkMy1sSVNsWngxU2NEWGE1bWo2?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 23:35 WIB",
-      "source": "Reuters",
       "category": "Umum Trading",
-      "title": "Storm Eric cuts power to hundreds of thousands in France, disrupts transport",
+      "title": "Liberia Imports of orthopaedic appliances; splints & other fracture appliances; hearing aid from United Arab Emirates",
       "titleId": "",
       "impact": "LOW",
       "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5",
-      "publisherUrl": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdWtZTmRBLU9CTWYzR29uV2l4VThiNmpoSl9LNDhzSmxXT0p5S0Y2dmJTeTBkQXpKMTBOXzNKa3hWeXFIUkJfeVpfTGx4WC1jUjlucWpfYkZKSE5BaldZc1BVX29obFd1UE0xUXdLd3NqZ3M5Q1hXVjg0XzBHcEZUbUZybTFQeVJZRVBuT0s4UzdxUXcwTnJobzRSY0dPWGlQYjYtc3VMZFFXWU9lMjRBaHZTN1hTVmNlQXFsR3g1UmZSUE1ScFFycF9venp3bU11X3BiM2R3MkNxX2tNVUlmSXl3WFl2a3JHQnpYNlByZ0trbjVXa2ZreUFmVW1MdFRnelFEZ1J1QWJDeFAt?oc=5",
+      "publisherUrl": "https://tradingeconomics.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "01 Jan 2027 14:19 WIB",
+      "publishedAtWib": "01 Jan 2027 20:12 WIB",
       "source": "Trading Economics",
       "category": "Umum Trading",
-      "title": "Zambia Imports of synthetic staple fibres, not processed for spinning from Germany",
+      "title": "Rwanda Exports of other articles of plastics to Malawi",
       "titleId": "",
       "impact": "LOW",
       "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0hWQnlYRTZURUJEU3VKNHhNbUNIS0lKWXEwN3ZSUXAwY0x3SE81em42dklaV0V0bzIzMnF5VkxIcUUxR3dhaVZmVU5KV056RlJpZ0tCVlRYOWRNVE95R3g4eFUtQkVhRnpXYk41TUpBbDBrR1FsSjdMQ3g5dTdWV2F4ZEE5dWJsQWRfc2RXdEw4d2J5MnRVdg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY0N5cVhfXzV1bEpSWFE4X3RjQlItcDVBZFNwODZlZHNWb3FsNk40QUZFMGRhdFpUdUp6R2xoZzZRSVVhbnNpeWZMS2p4dG1WZlRoVm05dnJaajZnTk9uMDNkdTNUdWpzRDgxTjc2QzlQSHpfaVJ1Nl9XMkNOc2FMUGlyY1NJQ3MtUm9YdQ?oc=5",
       "publisherUrl": "https://tradingeconomics.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     },
     {
-      "publishedAtWib": "01 Jan 2027 14:18 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "Montenegro Imports of iron and steel from Algeria",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80ZHlCQlRFV0NfUkNTelFuQVV6eFlsODIxUzNCZDlYcUJoZXlCRUV3OFpwUG9xZldTaFBMVHpiM0kwdlJkNlNzNHJxemg2TkNGMjBaTGZsdC1jUzFCTHpOcUtjUUZnTElLZUJIWnJqZEI0QnZm?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 23:30 WIB",
-      "source": "Bloomberg",
-      "category": "Umum Trading",
-      "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney",
-      "titleId": "Trump’s lebih tinggi Auto Tariffs Create New perdagangan Dilemma for Carney",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
-      "publisherUrl": "https://www.bloomberg.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 14:17 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "Montenegro Imports of articles of iron or steel from Algeria",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcWlRYVMzVVd6bkVITGJvV3JGaDNlcTVfMUhxWWV2TTU3SWlsaWZiOVB5bm03aGswMnZobnlYelYyMi05eGo2Vy1ueUxqVjNzMGRCeHRCWVhQU1Y1OE5sVW1SZU1QQURkc2Y1Q3dqM1JMMTVHQktSZ3lJQnF1czlKbw?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 14:13 WIB",
-      "source": "Trading Economics",
-      "category": "Komoditas",
-      "title": "Liberia Imports of copper plates, sheets and strip, over 0.15mm thick from United Arab Emirates",
-      "titleId": "Liberia Imports of Tembaga plates, sheets and strip, over 0.15mm thick from United Arab Emirates",
-      "impact": "MEDIUM",
-      "analysis": "Tembaga sensitif terhadap ekspektasi pertumbuhan global dan permintaan China; konfirmasi dengan DXY dan risk sentiment.",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQWpSTWlCdmJycDBEOXNzWGM2Q05Ram1IS2YzNE9idy1jdmkzR19uWkMtaHhwZXBHUjhibUtnZ051TElYRWVvMDRkWVpfb3R1eEhqUXV4cEM5Q1hsQ0RaZ3NTaGNSOXRacnJ2RkFVTTlOUW5tbF9fVGNHQTBIX0JDRXFjS2VYZER3UFFDcjVJUkcta2MwMjRxUW85X0NzTmdVbnRmWHJrQjY4OHJYQURB?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 23:28 WIB",
-      "source": "Bloomberg",
-      "category": "Komoditas",
-      "title": "Suhail Al Mheiri, Abu Dhabi National Oil Co for Distribution PJSC: Profile and Biography - Bloomberg.com",
-      "titleId": "Suhail Al Mheiri, Abu Dhabi National Minyak Co for Distribution PJSC: Profile and Biography - Bloomberg.com",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtQ3FtSFZBYTEyQ3dOT1FpOXpmVXVNeGFXeWlCUlVUSlZrYlMzQWZZS2pTMjR6OWR2V0o5YVFubG45TU96YS13LW5aU2k2b2IwUGxVNmt6OThrYjRmSlE?oc=5",
-      "publisherUrl": "https://www.bloomberg.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 14:06 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "Rwanda Imports of articles of iron or steel from Suriname",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uTm5abGRMUlctUTFuclBsWkE4LUg4anJZeXY5TGNFN09JUnp1Rmg0d0NKeWNwNFJDYm5oUTJYRHNPVGpoVkJ0Vzg4MWdZZVVMSkhtalc2cmU4ajk5NDhuYjBWV2xBaWptdjlfUzl3S0J3amhhQXdjSU94MVI?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 13:31 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "Zambia Imports of wadding, felt, nonwovens, yarns, twine, cordage from Cameroon",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3BWektTR3RodkFISVFETTBzUDQxeU9KMG5rRlhKWGlIcklhQm1Ga3JuODBxcWhnU2pOc3dCblVDZlVCYjA4VGRVX1E4aFk1a2RleFF6b253cUFoR2Q4My1oSk90VEQ2VlV1czVuZ3M4UmF2Z1c4NHFLR0FLVlkwbmtJTF90STF3QTBzbmFSSGhwck0zeE1icE90SQ?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 23:08 WIB",
-      "source": "Reuters",
-      "category": "Makro & Data",
-      "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
-      "titleId": "Saudi Arabia approves $67 billion borrowing plan for 2027 saat ekonomi comes under pressure",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
-      "publisherUrl": "https://www.reuters.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 13:26 WIB",
-      "source": "Trading Economics",
-      "category": "Komoditas",
-      "title": "Uzbekistan Exports of gold, unwrought or in semi-manufactured forms, or in powder form to United Arab Emirates",
-      "titleId": "Uzbekistan Exports of Emas, unwrought or in semi-manufactured forms, or in powder form to United Arab Emirates",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRGFkR1FsYS1INUkxNzRYRGpfVjF0SE4ydUoyOVl1dGFTbTVMVWhIVVdmWFhidHlzcDFTQW1BalAtNDhRdlhFY0ZlQmdneHhHR0YyZWp5SWpqelhuZXh5ejB2cmlmZlRrTDVIaENNci0zR0RYeFZhbkVyMTNxLWdIblZHLWtMeGQwOENnc1E5Y3RDNGV0UHZfelRXUHdfVm5ERlo3NTh4bGFHdzZPa2lYZlAyRWFaczhTQWVLZXNjUlNHR0loS184?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 13:26 WIB",
-      "source": "Trading Economics",
-      "category": "Geopolitik",
-      "title": "Israel Exports of ceramic products to Maldives",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jdG05ekdUdkdlOWtNZy1id3hBZ0I2dklGczJwbzVVQkkwN0JER2h3NzJrTWJ2Zlg1R3pxVDkxQlRFaVVGNmJ2UGVjclZXOVFTcmN0NWxLeEt3SDRsSXF5Z0YtdTdaUXQwanlHa2ZHS3c4aUZLM0JaSQ?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 23:00 WIB",
-      "source": "Yahoo Finance",
-      "category": "Saham",
-      "title": "How Entertainment Stocks Performed in 2026 | Analysis - Yahoo Finance Singapore",
-      "titleId": "How Entertainment saham Performed in 2026 | Analysis - Yahoo Finance Singapore",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1dWNUViSVByWUdGQk1ZanBlb09xM0UydGktNDBJTzBGbnhhdEVtdHJveGV6aW9RSDUzMHBuczV2LV9MTTJEUTlSaXdMMC1yUlhxc0FQMEstWUNBaGVqWGVYT2JhTDd0SzVCV29JUEI3R2ZtLVMySXR0d1EtMGlGWXFwZ2ZNZ0pSVHJ3RDJ5NVBCc0t6dzNibQ?oc=5",
-      "publisherUrl": "https://sg.finance.yahoo.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 13:26 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "Rwanda Exports of plastics to Panama",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lbzFvV0dtUDZROEVZQ0Z1eVZ5Y1ZzLTlLZ1BEV2ZmeWQ4VWZwTUhCNFh2UWV3SDJyTVBFczNkSWIxbGZUWHpaTmN6X1pXbEdfZng3bHl5YkN2dU5RSVdrb1d2YzBRN2FhMThZ?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 13:22 WIB",
-      "source": "Trading Economics",
-      "category": "Komoditas",
-      "title": "Papua New Guinea Exports of palm oil and its fractions, not chemically modified to New Zealand",
-      "titleId": "Papua New Guinea Exports of palm Minyak and its fractions, not chemically modified to New Zealand",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ2d4QUgzSTgtT19tMUdIUHE1bktqc3prcGdDUVVLTk14NjlaT1E4SUZMeGxzNkFDNHR3SnhzdUhIbk9UV2Y1ZHp5cVdZbUhHRmpCZ3ZpbEN1M3BCWXA3d0gzbGdUbHZLVXQxSmJIM2dPRHFnZ3NqTlp2cHhjQmloVERDUXNUSFY1NzluV2ZnSlNMOHRtV3hUUGFPak4yQU5PTmI3aDl0aHAzSUpW?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 22:52 WIB",
+      "publishedAtWib": "02 Jan 2027 03:48 WIB",
       "source": "Yahoo Finance",
       "category": "Umum Trading",
-      "title": "2027 could see tariff rates rise to pre-Supreme Court levels — unless Democrats intervene first",
-      "titleId": "2027 could see tariff rates naik to pre-Supreme Court levels — unless Democrats intervene first",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORXpfT3VmZTkzOGhtUXZaeW9CNGVNSUQ0WmgwV1dEYmhweko2TEJWR3pSREpNVW9jLVlUR3RvdmIzOVN3dVlQTkotWnNYX3NGV0FycFBIUzh2MWxIVG9QZzhQaTVXYkFDaDNnemhDcEswbTB0R3N0MUh1RktSd2xuczROYWotRTFGSTVNSFhqelpEdXl4YlVvR1B4dFNGQzMtakZubHRyTjlPX0NNWE9UZ1pPR0NsRXlTMnh6WUR5c2xOYkg3RVFYcnlQTi1rSnp6SHBDU2M5Q0paWEJNZnlyekZUb3J4UQ?oc=5",
-      "publisherUrl": "https://finance.yahoo.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 13:20 WIB",
-      "source": "Trading Economics",
-      "category": "Umum Trading",
-      "title": "Iceland Exports of estimate of low valued import transactions to Macau",
+      "title": "Cardano ADA (ADA-USD) Live Price, News, Chart & Price History",
       "titleId": "",
       "impact": "LOW",
       "analysis": "",
       "assetImpacts": [],
       "priceResponse": "",
       "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdExyTnZPV0xWNmtfRE9kNU1oOUhGeXRWbWs3ME5tak02dUREZzA1TlRWRlNEckhWay1LYlR0bi1jeUdoU3pyU3plUlg5Zm9FbVU2T1ZEaC1fTUJtejRjSWlxZHNuc01HQlBpbzhWRW9acUxUUVNCZURmNno5WXhhTlNKMzUzU3h2NC1UNURuNHVSMWFmZk1HMkx3?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 13:20 WIB",
-      "source": "Trading Economics",
-      "category": "Geopolitik",
-      "title": "Zambia Imports of articles of goldsmith/silversmith wares from Thailand",
-      "titleId": "",
-      "impact": "HIGH",
-      "analysis": "Eskalasi geopolitik/Hormuz cenderung menaikkan risk premium minyak dan permintaan safe haven. Efek akhir pada emas tetap perlu dikonfirmasi oleh DXY dan yield AS.",
-      "assetImpacts": [
-        {
-          "asset": "XAUUSD",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "Silver",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "Brent",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "WTI",
-          "direction": "↑",
-          "response": "MENGIKUTI"
-        },
-        {
-          "asset": "US equities",
-          "direction": "↓",
-          "response": "MELAWAN"
-        },
-        {
-          "asset": "Bitcoin",
-          "direction": "↓",
-          "response": "TERTAHAN"
-        }
-      ],
-      "priceResponse": "XAUUSD MENGIKUTI • Silver MENGIKUTI • Brent MENGIKUTI",
-      "contradictions": "US equities melawan tekanan fundamental rule-based",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUk9BamE1NWx5UkxCSERaeFRMYjBsRUFDMUE2TGFGWjV1QU9xUHFlUl9IWDVCcEh6ckZjQmpMUXZjY0t3Y2prc3FfQXY3ejdNNUNKblltSG85VWk0WHlKd3hxcHg3RDc4UmRNbDlranhReHZxby0tamdQTFFTWk9KeWk0Zi1UVnczcXk2bzk3bWl1SmI0bFBDWlg2YTBQbHVGc19TQUdSVQ?oc=5",
-      "publisherUrl": "https://tradingeconomics.com",
-      "verificationLevel": "HEADLINE_METADATA_ONLY"
-    },
-    {
-      "publishedAtWib": "01 Jan 2027 22:35 WIB",
-      "source": "Yahoo Finance",
-      "category": "Umum Trading",
-      "title": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML",
-      "titleId": "",
-      "impact": "LOW",
-      "analysis": "",
-      "assetImpacts": [],
-      "priceResponse": "",
-      "contradictions": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVd5Q182aUtONXpuQmZubUJSR1BmRlROa0QtRzFHS1R3U282WEFCOThiRWlnYUc2OVFHbUVIRWJqbHhoTkt5Rm81XzlqN2lDdXV4Y3Z6WFJGYWp6Sy1DSkxmUzBJZU02NHpYNjMwekszR2k4eUFjTWlBV1VwRTlvOWxNZ1VOVjNmSXNoSmVaYk5xV1dxYzc5ZVNTQzE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01aURxTnVXVXBKb1FVREsyaVRKYUl5Z0Q1NGpfT1d3Qk04NVVPU0F6aFYyNUtrVGJjVlZnR180Q0ZYT3I0VmhUWUNwYlFEczZ1eFE?oc=5",
       "publisherUrl": "https://finance.yahoo.com",
       "verificationLevel": "HEADLINE_METADATA_ONLY"
     }
   ],
   "calendar": [],
   "sourceStats": {
-    "Reuters": 7,
+    "Reuters": 10,
     "Bloomberg": 3,
-    "Yahoo Finance": 6,
+    "Yahoo Finance": 3,
     "Trading Economics": 32,
     "Forex Factory": 0
   },
